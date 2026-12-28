@@ -1,0 +1,222 @@
+{
+ "guides": [
+  {
+   "device": "TI-Nspire CX II CAS",
+   "sections": [
+    {"h": "Set degree mode (do this first)", "steps": [
+     "From the Home screen press 5 then 2 (Settings → Document Settings). Inside an open document: home key, then 5, then 2.",
+     "Set Angle to Degree and confirm with OK.",
+     "Graphs pages have their own Graphing Angle setting. Check it too, or set it to Auto so it follows the document setting."
+    ]},
+    {"h": "One-variable statistics", "steps": [
+     "Add a Lists & Spreadsheet page. Give the column a name at the top and type the data underneath.",
+     "Press menu → Statistics → Stat Calculations → One-Variable Statistics.",
+     "Analyse 1 list, choose your column name as the X1 list, then OK.",
+     "Read the mean x̄, sample standard deviation s_{x}, then scroll down for the minimum, Q1, median, Q3 and maximum."
+    ]},
+    {"h": "Boxplot", "steps": [
+     "Enter the data in a named column in Lists & Spreadsheet.",
+     "Add a Data & Statistics page. Click to add a variable on the horizontal axis and choose your column. A dot plot appears first.",
+     "Press menu → Plot Type → Box Plot.",
+     "This is a boxplot with outliers shown separately: whiskers reach no further than 1.5 × IQR from the box. Move the cursor over the plot to read the values."
+    ]},
+    {"h": "Scatterplot and least squares line", "steps": [
+     "Enter the explanatory (x) and response (y) data in two named columns.",
+     "Add a Data & Statistics page. Click to add the x variable on the horizontal axis and the y variable on the vertical axis.",
+     "Press menu → Analyze → Regression → Show Linear (a+bx). The line and its equation appear.",
+     "For a, b, r and r², go back to the spreadsheet: menu → Statistics → Stat Calculations → Linear Regression (a+bx). Choose the x list and y list, then OK.",
+     "Write the answer using the variable names, not x and y."
+    ]},
+    {"h": "Residual plot", "steps": [
+     "Start with a scatterplot that has the regression line showing.",
+     "Press menu → Analyze → Residuals → Show Residual Plot.",
+     "Random scatter about zero supports a linear model. A curved pattern means a linear model may not suit."
+    ]},
+    {"h": "Log scale and other transformations", "steps": [
+     "In Lists & Spreadsheet, name an empty column, for example logy.",
+     "In the formula cell (the = row under the name), type =log(y,10), using your column name in place of y. Other examples: =x^2 or =1/y.",
+     "Plot the new column on a Data & Statistics page, or use it in Linear Regression (a+bx).",
+     "Include the transformation in your equation, for example log_{10}(y) = a + bx. To undo log base 10, use 10^{value}."
+    ]},
+    {"h": "Sequences: recursion tables and plots", "steps": [
+     "Open a Graphs page. Press menu → Graph Entry/Edit → Sequence → Sequence.",
+     "Enter the rule, for example u1(n) = u1(n−1) × 1.05, then enter the initial term. Press enter.",
+     "Press ctrl then T to show the table of values beside the graph. Press the same keys again (with the graph side active) to hide it.",
+     "Check which n your question calls the first term or the starting value (V_{0}). The calculator may number from 1."
+    ]},
+    {"h": "Finance Solver (TVM)", "steps": [
+     "On a Calculator page press menu → Finance → Finance Solver.",
+     "Fill in N (number of payments), I(%) (annual rate as a percentage), PV, Pmt, FV, PpY, CpY. PpY and CpY are normally equal (12 for monthly). Set PmtAt to END unless told otherwise.",
+     "Signs: money you receive is positive, money you pay out is negative. Loan: PV positive, Pmt negative. Savings or investment: PV and Pmt negative, FV positive.",
+     "Move to the unknown field with tab and press enter. Press esc to exit.",
+     "Interpret the sign and round money to the nearest cent in your written answer."
+    ]},
+    {"h": "Solving equations and simultaneous equations", "steps": [
+     "On a Calculator page press menu → Algebra → Solve, or type solve(. Example: solve(3x+5=20,x).",
+     "Simultaneous equations: from the templates menu choose the system of equations template, enter both equations, move out of the template, type ,{x,y}) and press enter.",
+     "Write the equations you solved in your working, then the answer."
+    ]},
+    {"h": "Graphing and intersections", "steps": [
+     "Open a Graphs page and enter one rule as f1(x) and the other as f2(x).",
+     "Adjust the window until you can see the crossing point.",
+     "Press menu → Analyze Graph → Intersection.",
+     "Move the cursor left of the crossing and press enter (lower bound), then right of it and press enter (upper bound). The coordinates appear."
+    ]},
+    {"h": "Matrices", "steps": [
+     "On a Calculator page press menu → Matrix & Vector → Create → Matrix, or use the matrix template from the Math Template menu. Set rows and columns and fill in the entries.",
+     "Product: enter the first matrix template, press ×, enter the second, then enter. The columns of the first must equal the rows of the second.",
+     "Determinant: menu → Matrix & Vector → Determinant, then enter the matrix.",
+     "Inverse: enter the matrix followed by the power −1 (^−1). A \"Singular matrix\" error means the determinant is 0 and there is no inverse.",
+     "To solve AX = B, calculate A^{−1} × B (inverse on the left)."
+    ]},
+    {"h": "Trigonometry and solving triangles", "steps": [
+     "Check Degree mode first (see the first section).",
+     "Right-angled triangle: solve an equation such as solve(sin(35)=x/12,x).",
+     "Sine rule: solve(a/sin(40)=12/sin(65),a). Cosine rule: solve(c^2=7^2+9^2−2×7×9×cos(50),c) and keep the positive value.",
+     "Finding an angle: use sin⁻¹, cos⁻¹ or tan⁻¹. With the sine rule, check whether the obtuse angle (180° − your answer) also fits."
+    ]}
+   ]
+  },
+  {
+   "device": "Casio ClassPad",
+   "sections": [
+    {"h": "Set degree mode (do this first)", "steps": [
+     "Open Main, open the settings menu (top left of the screen) and choose Basic Format.",
+     "Under Angle choose Degree, then tap Set.",
+     "Check that Deg shows in the status bar at the bottom of the screen."
+    ]},
+    {"h": "One-variable statistics", "steps": [
+     "Open the Statistics application. Tap Edit → Clear All.",
+     "Type the data into list1, tapping EXE after each value.",
+     "Tap Calc → One-Variable. Set XList to list1 and Freq to 1 (or to your frequency list), then tap OK.",
+     "Read x̄, the sample standard deviation (the one marked n−1), then scroll for minX, Q1, Med, Q3, maxX."
+    ]},
+    {"h": "Boxplots and histograms", "steps": [
+     "With the data in list1, tap SetGraph and tick only StatGraph1.",
+     "Tap SetGraph → Setting…. Draw: On, Type: MedBox, XList: list1, Freq: 1. Tick Show Outliers, then tap Set.",
+     "Tap the graph icon. Tap the trace icon and use the cursor keys to read the five-number summary and any outliers.",
+     "Parallel boxplots: put the second data set in list2 and set tab 2 (StatGraph2) to MedBox with XList list2.",
+     "Histogram: set Type to Histogram. When asked, HStart is the left edge of the first column and HStep is the column width."
+    ]},
+    {"h": "Scatterplot and least squares line", "steps": [
+     "In Statistics, put the explanatory (x) data in list1 and the response (y) data in list2.",
+     "Tap SetGraph and leave only StatGraph1 ticked. In Setting…: Draw On, Type Scatter, XList list1, YList list2. Tap Set, then the graph icon.",
+     "Tap Calc → Regression → Linear Reg, check the lists and tap OK.",
+     "For y = a·x + b, a is the gradient and b is the y-intercept. Also record r and r². Tap OK to draw the line.",
+     "Write the answer using the variable names, not x and y."
+    ]},
+    {"h": "Residual plot", "steps": [
+     "When setting up Linear Reg, set Copy Residual to list3. The residuals are stored there.",
+     "Tap SetGraph and untick Previous Reg.",
+     "In the StatGraph1 settings choose Scatter with XList list1 and YList list3, then draw.",
+     "Random scatter about zero supports a linear model. A curved pattern means a linear model may not suit."
+    ]},
+    {"h": "Log scale and other transformations", "steps": [
+     "In Statistics, enter the original data in list1 and list2.",
+     "Tap the Cal cell at the bottom of an empty list (list3), type log(list1) or log(list2) and press EXE.",
+     "Use list3 in place of the original list in the StatGraph settings and in Linear Reg.",
+     "Include the transformation in your equation, for example log_{10}(y) = a + bx. Check one value by hand so you know base 10 was used."
+    ]},
+    {"h": "Sequences: recursion tables", "steps": [
+     "Open the Sequence application. Tap Edit → Clear All → OK.",
+     "Tap Type and choose a_{n+1} with first term a_{1} (the second option). Choose the a_{0} type if your sequence starts at term 0, such as V_{0}.",
+     "Enter the rule, for example a_{n+1} = a_{n} × 1.05 (use the n,a_{n} menu), tap EXE, then enter the first term. Make sure the rule is ticked.",
+     "Tap the table-settings icon, set Start and End, tap OK, then tap the table icon. Tap Resize to see more rows.",
+     "To show running totals, open the ◆ menu → Σdisplay → On before making the table."
+    ]},
+    {"h": "Financial application (TVM)", "steps": [
+     "Open the Financial application. Tap Edit → Clear All, then tap Compound Interest.",
+     "On the Format tab check Odd Period is Off and Payment Date is End of period, unless told otherwise.",
+     "Fill in N, I% (annual rate as a percentage), PV, PMT, FV, P/Y and C/Y. Use 12 and 12 for monthly; PMT = 0 if there are no regular payments.",
+     "Signs: money you receive is positive, money you pay out is negative. Loan: PV positive, PMT negative. Savings or investment: PV and PMT negative, FV positive.",
+     "Tap the button beside the unknown value to calculate it. Tap Edit → Clear Page before a new question."
+    ]},
+    {"h": "Solving equations and simultaneous equations", "steps": [
+     "In Main, tap Action → Equation/Inequality → solve, type the equation and press EXE. Add ,a if the unknown is not x.",
+     "Simultaneous: open the keyboard, tap 2D, then the simultaneous-equations template (curly bracket). Tap it twice for three equations.",
+     "Enter one equation on each line, type x,y after the vertical bar and press EXE."
+    ]},
+    {"h": "Graphing and intersections", "steps": [
+     "Open Graph & Table. Tap Edit → Clear All.",
+     "Type the rules into y1 and y2, pressing EXE after each, then tap the graph icon.",
+     "Set the window, for example Zoom → Quick Standard, and adjust until the crossing point is visible.",
+     "Tap Analysis → G-Solve → Intersect and read xc and yc."
+    ]},
+    {"h": "Matrices", "steps": [
+     "In Main, open the keyboard and tap 2D, then CALC. Use the matrix templates to set the size and enter the values.",
+     "To store a matrix, add → A after it (the assign arrow), then press EXE.",
+     "Product: type or enter the two matrices next to each other (or A×B) and press EXE.",
+     "Determinant: tap Action → Matrix-Calculation → det, then enter the matrix or its name.",
+     "Inverse: raise the matrix to the power −1, for example A^−1. \"Undefined\" means there is no inverse.",
+     "To solve AX = B, calculate A^−1 × B. Keep the display on Standard to see fractions."
+    ]},
+    {"h": "Trigonometry and solving triangles", "steps": [
+     "Check that Deg shows in the status bar.",
+     "In Main use solve, for example solve(sin(35)=x/12,x).",
+     "Sine rule: solve(a/sin(40)=12/sin(65),a). Cosine rule: solve(c^2=7^2+9^2−2×7×9×cos(50),c) and keep the positive value.",
+     "Finding an angle: use sin⁻¹, cos⁻¹ or tan⁻¹. With the sine rule, check whether the obtuse angle (180° − your answer) also fits."
+    ]}
+   ]
+  },
+  {
+   "device": "Both calculators: mistakes and checklist",
+   "sections": [
+    {"h": "Common calculator mistakes", "steps": [
+     "Radian mode left on: a quick test is sin(30), which should give 0.5.",
+     "Old data left in a list or finance field. Clear before each new question.",
+     "Using the population standard deviation when the data are a sample.",
+     "Swapping the explanatory and response variables in regression.",
+     "Reading y = a + bx as y = ax + b. Check which letter is the gradient.",
+     "Finance Solver: wrong signs, N entered in years instead of number of payments, or the rate entered as a decimal.",
+     "Rounding too early. Keep full values until the final line.",
+     "Writing calculator syntax as your answer. Use normal maths notation and show the method for questions worth more than 1 mark."
+    ]},
+    {"h": "Exam-day checklist", "steps": [
+     "Ask your school which parts of each assessment are technology-free and what restricted mode and notes it allows.",
+     "Charge the calculator fully the night before.",
+     "Keep the operating system up to date. VCAA's 2027 instructions list version 6.4 for the TI-Nspire CX II CAS and 2.01.7003 for the ClassPad II; check for newer ones.",
+     "Back up anything you want to keep: restricted mode and resets can remove access to or delete stored content.",
+     "Remove any lid or cover that has printed instructions or formulas.",
+     "VCAA external exams, TI: a staff member places it in Press-to-Test. Check the light on top is blinking and a padlock shows on screen.",
+     "VCAA external exams, ClassPad: a staff member places it in Exam Mode. Check for the R under the battery indicator.",
+     "After restricted mode is on, check Degree mode again before you start."
+    ]}
+   ]
+  }
+ ],
+ "sources": [
+  ["VCAA: Instructions for CAS technology in 2027 VCE Mathematics examinations", "https://www.vcaa.vic.edu.au/sites/default/files/2026-12/Instructions_for_CAS_technology_in_VCE_Mathematics_examinations.pdf"],
+  ["TI: Customizing Document Settings", "https://education.ti.com/html/eguides/nspire/EG_Nspire/EN/content/m_confighh/hc_customizing_document_settings.HTML"],
+  ["TI: Statistical Calculations", "https://education.ti.com/html/eguides/nspire/EG_Nspire/EN/content/m_listssheet/ls_statistical_calculations.HTML"],
+  ["Dummies: One-variable statistics on the TI-Nspire", "https://www.dummies.com/article/technology/electronics/graphing-calculators/one-variable-statistics-on-the-ti-nspire-183101"],
+  ["TI: Working with Numeric Plot Types", "https://education.ti.com/html/eguides/nspire/EG_Nspire/EN/content/m_datastats/ds_working_numeric_plot.HTML"],
+  ["Macmillan: TI-Nspire Technology Corner (regression)", "https://www.macmillanlearning.com/studentresources/highschool/statistics/tps6e/ti_nspire/ti_nspire_technology_corner_9.pdf"],
+  ["TI: Residuals activity notes", "https://edresources.ti.com/-/media/92895CFC84774943A15E1892356C2B48"],
+  ["M. Judd: Transformations (VCE, TI-Nspire)", "https://juddy.com.au/wp-content/uploads/2016/03/FM-Transformations.pdf"],
+  ["TI Solution 31831: recursive sequence on TI-Nspire", "https://education.ti.com/en/customer-support/knowledge-base/ti-nspire-family/product-usage/31831"],
+  ["TI Solution 27110: sequence table", "https://education.ti.com/en/customer-support/knowledge-base/ti-nspire-family/product-usage/27110"],
+  ["TI: Financial Calculations", "https://education.ti.com/html/eguides/nspire/EG_Nspire/EN/content/m_calculator/ca_financial_calculations.HTML"],
+  ["Financial calculations on TI-Nspire", "https://www2.arnes.si/~mpavle1/ib/tinspire_finance.html"],
+  ["SimpleStudy: Finance solver (VCE General Mathematics)", "https://simplestudy.com/au/vce/general-mathematics/revision-notes/loans-and-investments/using-a-finance-solver-to-find-the-balance-and-final-payment"],
+  ["SimpleStudy: Matrix inverse and determinant (VCE General Mathematics)", "https://simplestudy.com/au/vce/general-mathematics/revision-notes/matrices/matrix-inverse-the-determinant-and-matrix-equations"],
+  ["TI Solution 29690: matrix inverse", "https://education.ti.com/en/customer-support/knowledge-base/ti-nspire-family/product-usage/29690"],
+  ["Dummies: TI-Nspire matrix commands", "https://www.dummies.com/article/technology/electronics/graphing-calculators/ti-nspire-calculator-application-menus-matrix-commands-183376"],
+  ["St Leonards College: TI-Nspire CAS appendix (solve)", "https://cpb-ap-se2.wpmucdn.com/learn.stleonards.vic.edu.au/dist/e/64/files/2012/11/Year9_tinspire.pdf"],
+  ["TI: Solving a system of equations by graphing", "https://edresources.ti.com/-/media/files/ti-education/us/professional-development/teks/tutorial-guides/ti-nspire-solving-a-system-of-equations.pdf"],
+  ["ClassPad Help Series index (General Mathematics)", "https://www.classpad.com.au/cp/ac/sideG1200.html"],
+  ["ClassPad 002: Setting up, Main", "https://www.classpad.com.au/cp/pdf/CP002_Setting_Up_2.pdf"],
+  ["ClassPad 401: Statistical calculations from a list", "https://www.classpad.com.au/cp/pdf/CP401_Statistical_Calculations_List.pdf"],
+  ["ClassPad 403: Boxplot from a list", "https://www.classpad.com.au/cp/pdf/CP403_Boxplot_List.pdf"],
+  ["ClassPad 405: Multiple boxplots", "https://www.classpad.com.au/cp/pdf/CP405_Multiple_Boxplots.pdf"],
+  ["ClassPad 406: Histogram from a list", "https://www.classpad.com.au/cp/pdf/CP406_Histogram_List.pdf"],
+  ["ClassPad II CP411: Scatterplot and regression", "https://classpad.com.au/cp2/pdf/CP411_Scatterplot_and_Regression.pdf"],
+  ["ClassPad 442: Residuals and residual plots", "https://www.classpad.com.au/cp/pdf/CP442_Residuals_And_Residual_Plots.pdf"],
+  ["Cambridge: Data transformation chapter (ClassPad log column)", "https://www.cambridge.edu.au/downloads/education/extra/209/PageProofs/Further%20Maths%20TINCP/Core%206.pdf"],
+  ["ClassPad II CP802: Simple recursive sequences", "https://www.casioeducation.shriro.com.au/wp-content/uploads/2020/06/CP802_Simple_Recursive_Sequences.pdf"],
+  ["ClassPad II CP922: Financial compound interest", "https://www.casioeducation.shriro.com.au/wp-content/uploads/2020/06/CP922_Financial_Compound_Interest.pdf"],
+  ["ClassPad 202: Solving equations with solve", "https://www.classpad.com.au/cp/pdf/CP202_Solving_Equations_With_Solve.pdf"],
+  ["ClassPad 206: Simultaneous linear equations", "https://www.classpad.com.au/cp/pdf/CP206_Solving_Simultaneous_Linear_Eqns_2.pdf"],
+  ["ClassPad 305: Simultaneous equations graphically", "https://www.classpad.com.au/cp/pdf/CP305_Graph_Simultaneous_Equations_1.pdf"],
+  ["ClassPad 055: Matrix operations", "https://www.classpad.com.au/cp/pdf/CP055_Matrix_Operations.pdf"]
+ ]
+}

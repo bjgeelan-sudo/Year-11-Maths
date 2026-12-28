@@ -1,0 +1,1507 @@
+{
+ "id": "general",
+ "name": "General Mathematics",
+ "blurb": "Practical, technology-friendly maths covering statistics, finance, matrices, networks, graphs and measurement. It suits students who want useful maths for business, trades, health or social science pathways and leads into VCE General Mathematics Units 3 and 4.",
+ "topics": [
+  {
+   "id": "gm-data",
+   "unit": 1,
+   "area": "Data analysis, probability and statistics",
+   "title": "Investigating and comparing data distributions",
+   "overview": "Classify data, choose a suitable display, and summarise a distribution by its shape, centre, spread and outliers. You then compare two or more groups and write conclusions in context.",
+   "notes": [
+    {
+     "h": "Types of data and displays",
+     "b": "Categorical data are names or labels. Nominal categories have no order (eye colour); ordinal categories do (small, medium, large). Numerical data are quantities: discrete values are counted (number of pets), continuous values are measured (height). Interval scales have no true zero (temperature in °C); ratio scales do (mass), so “twice as heavy” makes sense.\n• Categorical: frequency table or bar chart; report the mode.\n• Small numerical sets: dot plot or stem plot (keeps every value; include a key).\n• Large numerical sets: histogram."
+    },
+    {
+     "h": "Describing a distribution",
+     "b": "Comment on shape, centre, spread and outliers. A symmetrical distribution has mean ≈ median. A positively skewed one has a long tail to the right (mean usually above median); a negatively skewed one has a tail to the left.\nUse the median and IQR for skewed data or data with outliers. Use the mean x̄ and sample standard deviation s for roughly symmetrical data: s = √(Σ(x − x̄)² ÷ (n − 1)).\nFor bell-shaped data, about 68% of values lie within 1s of the mean, 95% within 2s and 99.7% within 3s."
+    },
+    {
+     "h": "Five-number summary and boxplots",
+     "b": "The summary is minimum, Q_{1}, median, Q_{3}, maximum. Range = maximum − minimum and IQR = Q_{3} − Q_{1}. A value is a possible outlier if it is below Q_{1} − 1.5 × IQR or above Q_{3} + 1.5 × IQR. On a boxplot, outliers are plotted as separate points and each whisker stops at the most extreme value that is not an outlier."
+    },
+    {
+     "h": "Worked example and comparing groups",
+     "b": "Data: 4, 6, 7, 9, 10, 12, 13, 15, 30.\nMedian = 5th value = 10. Lower half 4, 6, 7, 9 gives Q_{1} = 6.5. Upper half 12, 13, 15, 30 gives Q_{3} = 14. IQR = 7.5. Upper fence = 14 + 1.5 × 7.5 = 25.25, so 30 is a possible outlier.\nTo compare groups, use parallel boxplots or a back-to-back stem plot. Write one sentence each on centre (medians), spread (IQRs and ranges) and outliers, quoting the numbers and the context."
+    }
+   ],
+   "pitfalls": [
+    "Finding the median without ordering the data first. Always sort, and check that your count matches n.",
+    "Including the median in both halves when n is odd. In the usual VCE method, leave it out before finding Q₁ and Q₃.",
+    "Comparing groups with no numbers or context (“B is better”). Quote the statistics with units and say what they mean."
+   ],
+   "cards": [
+    [
+     "Nominal vs ordinal data",
+     "Both categorical. Ordinal categories have a natural order; nominal ones do not."
+    ],
+    [
+     "Discrete vs continuous data",
+     "Discrete is counted; continuous is measured and can take any value in an interval."
+    ],
+    [
+     "Five-number summary",
+     "Minimum, Q₁, median, Q₃, maximum."
+    ],
+    [
+     "IQR formula and meaning",
+     "Q₃ − Q₁: the spread of the middle 50% of the data."
+    ],
+    [
+     "Outlier fences",
+     "Lower: Q₁ − 1.5 × IQR\nUpper: Q₃ + 1.5 × IQR"
+    ],
+    [
+     "When to use median and IQR",
+     "When the data are skewed or contain outliers."
+    ],
+    [
+     "Shape of positive skew",
+     "Long tail towards larger values; mean usually greater than median."
+    ],
+    [
+     "68–95–99.7% rule",
+     "For bell-shaped data: about 68%, 95% and 99.7% lie within 1, 2 and 3 standard deviations of the mean."
+    ],
+    [
+     "Sample standard deviation formula",
+     "s = √(Σ(x − x̄)² ÷ (n − 1))"
+    ],
+    [
+     "What to compare between groups",
+     "Centre, spread, outliers (and shape), in context with numbers."
+    ]
+   ],
+   "mcq": [
+    {
+     "q": "T-shirt sizes recorded as S, M, L and XL are which type of data?",
+     "options": [
+      "Nominal",
+      "Ordinal",
+      "Discrete numerical",
+      "Continuous numerical"
+     ],
+     "answer": 1,
+     "why": "They are categories with a natural order."
+    },
+    {
+     "q": "Find the IQR of: 3, 5, 7, 8, 12, 13, 20.",
+     "options": [
+      "8",
+      "17",
+      "10",
+      "5"
+     ],
+     "answer": 0,
+     "why": "Q₁ = 5 and Q₃ = 13, so IQR = 8."
+    },
+    {
+     "q": "A data set has Q₁ = 20 and Q₃ = 32. What is the upper fence?",
+     "options": [
+      "44",
+      "38",
+      "62",
+      "50"
+     ],
+     "answer": 3,
+     "why": "32 + 1.5 × 12 = 50."
+    },
+    {
+     "q": "House prices in a suburb are strongly positively skewed. Which pair best describes centre and spread?",
+     "options": [
+      "Mean and standard deviation",
+      "Mode and range",
+      "Median and IQR",
+      "Mean and range"
+     ],
+     "answer": 2,
+     "why": "The median and IQR are resistant to extreme values."
+    }
+   ],
+   "written": [
+    {
+     "q": "The number of text messages sent by 9 students in one hour was:\n12, 15, 9, 18, 15, 22, 11, 15, 20\na) State the mode.\nb) Find the median and range.\nc) Find the IQR.",
+     "marks": 4,
+     "tech": "free",
+     "hints": [
+      "Write the values in order first.",
+      "With 9 values the median is the 5th. Leave it out, then find the middle of each group of 4."
+     ],
+     "solution": "Ordered: 9, 11, 12, 15, 15, 15, 18, 20, 22.\na) Mode = 15 [1]\nb) Median = 5th value = 15 [1]; range = 22 − 9 = 13 [1]\nc) Q₁ = (11 + 12) ÷ 2 = 11.5, Q₃ = (18 + 20) ÷ 2 = 19, so IQR = 7.5 [1]"
+    },
+    {
+     "q": "Five-number summaries of travel times to school (minutes):\nBus group: 4, 18, 23, 28, 46\nCar group: 6, 11, 15, 19, 27\na) Show whether the bus group’s maximum and minimum are possible outliers.\nb) Compare the two distributions in terms of centre and spread.",
+     "marks": 5,
+     "tech": "free",
+     "hints": [
+      "Find the IQR of the bus group, then both fences.",
+      "For b), compare medians in one sentence and IQRs (or ranges) in another, using the context."
+     ],
+     "solution": "a) IQR = 28 − 18 = 10 [1]. Fences: 18 − 15 = 3 and 28 + 15 = 43 [1]. 46 > 43 so it is a possible outlier; 4 > 3 so it is not [1].\nb) Centre: the median bus time (23 min) is 8 minutes longer than the median car time (15 min) [1]. Spread: bus times are more variable, with IQR 10 min compared with 8 min (range 42 min compared with 21 min) [1]."
+    },
+    {
+     "q": "a) Five quiz scores have a mean of 14. Four of them are 10, 12, 15 and 17. Find the fifth score and the sample standard deviation of all five, correct to 2 decimal places.\nb) The heights of 400 students are bell-shaped with mean 170 cm and standard deviation 8 cm. Estimate the number of students taller than 186 cm, and the percentage between 162 cm and 186 cm.",
+     "marks": 6,
+     "tech": "active",
+     "hints": [
+      "The total of the five scores is 5 × 14. For b), count how many standard deviations each height is from 170.",
+      "186 is 2 standard deviations above the mean and 162 is 1 below. Split the 68% and 95% in half."
+     ],
+     "solution": "a) Fifth score = 70 − 54 = 16 [1]. Squared deviations from 14: 16, 4, 1, 9, 4, total 34 [1]. s = √(34 ÷ 4) ≈ 2.92 [1]\nb) 186 = mean + 2s, so 2.5% are taller [1]: 0.025 × 400 = 10 students [1]. From 162 to 186: 34% + 47.5% = 81.5% [1]"
+    }
+   ]
+  },
+  {
+   "id": "gm-sequences",
+   "unit": 1,
+   "area": "Algebra, number and structure",
+   "title": "Arithmetic and geometric sequences and recurrence relations",
+   "overview": "Generate sequences from first-order linear recurrence relations and write their explicit rules. Tables and graphs show whether a sequence increases, decreases, oscillates or approaches a limit, which lets you model growth and decay.",
+   "notes": [
+    {
+     "h": "Sequences and recurrence relations",
+     "b": "A sequence is an ordered list of numbers: a function whose domain is n = 0, 1, 2, … A recurrence relation gives a starting value and a rule for getting the next term:\nt_{0} = a,  t_{n+1} = R × t_{n} + d\nOn a CAS, enter the starting value, press Enter, then type the rule using Ans and keep pressing Enter, counting the steps."
+    },
+    {
+     "h": "Arithmetic sequences",
+     "b": "Add the same common difference d each step: t_{0} = a, t_{n+1} = t_{n} + d. Explicit rule: t_{n} = a + nd.\nThe graph of t_{n} against n is a set of points in a straight line. It increases if d > 0, decreases if d < 0 and is constant if d = 0. Do not join the points, because n takes whole-number values only."
+    },
+    {
+     "h": "Geometric sequences",
+     "b": "Multiply by the same common ratio R each step: t_{0} = a, t_{n+1} = R × t_{n}. Explicit rule: t_{n} = a × R^{n}. For a positive starting value:\n• R > 1: exponential growth\n• 0 < R < 1: decay, approaching 0\n• R = 1: constant\n• R < 0: oscillating (approaches 0 if −1 < R < 0)\nTo test a list, check differences (arithmetic) and then ratios (geometric)."
+    },
+    {
+     "h": "Worked example",
+     "b": "A town of 5000 people grows by 4% each year. Each year the population is multiplied by 1.04:\nP_{0} = 5000,  P_{n+1} = 1.04 × P_{n}\nExplicit rule: P_{n} = 5000 × 1.04^{n}\nAfter 6 years: P_{6} = 5000 × 1.04^{6} ≈ 6327 people.\nTo find when it first passes 7000, make a table: P_{8} ≈ 6843 and P_{9} ≈ 7117, so it happens during the 9th year."
+    }
+   ],
+   "pitfalls": [
+    "Confusing t₀ with t₁. With a starting value t₀ = a, the rules are a + nd and a × Rⁿ, and t₃ is the fourth number listed.",
+    "Using 0.15 as the ratio for a 15% decrease. The ratio is what remains: R = 0.85.",
+    "Rounding every step. Keep full calculator accuracy and round only the final answer."
+   ],
+   "cards": [
+    [
+     "Recurrence relation for an arithmetic sequence",
+     "t₀ = a, t_{n+1} = t_{n} + d"
+    ],
+    [
+     "Explicit arithmetic rule",
+     "t_{n} = a + nd"
+    ],
+    [
+     "Recurrence relation for a geometric sequence",
+     "t₀ = a, t_{n+1} = R × t_{n}"
+    ],
+    [
+     "Explicit geometric rule",
+     "t_{n} = a × R^{n}"
+    ],
+    [
+     "Finding d",
+     "Subtract any term from the next one."
+    ],
+    [
+     "Finding R",
+     "Divide any term by the one before it."
+    ],
+    [
+     "Ratio for an r% increase",
+     "R = 1 + r/100"
+    ],
+    [
+     "Ratio for an r% decrease",
+     "R = 1 − r/100"
+    ],
+    [
+     "Behaviour when R is negative",
+     "The terms oscillate in sign (for a non-zero start)."
+    ],
+    [
+     "Graph of an arithmetic sequence",
+     "Separate points lying on a straight line with gradient d."
+    ]
+   ],
+   "mcq": [
+    {
+     "q": "t₀ = 5 and t_{n+1} = t_{n} + 4. What is t₆?",
+     "options": [
+      "25",
+      "33",
+      "29",
+      "24"
+     ],
+     "answer": 2,
+     "why": "t₆ = 5 + 6 × 4 = 29."
+    },
+    {
+     "q": "Which explicit rule gives the sequence 20, 17, 14, 11, … starting at n = 0?",
+     "options": [
+      "t_{n} = 20 − 3n",
+      "t_{n} = 23 − 3n",
+      "t_{n} = 20 × 3^{n}",
+      "t_{n} = 3n − 20"
+     ],
+     "answer": 0,
+     "why": "Start 20 and common difference −3."
+    },
+    {
+     "q": "A geometric sequence has t₀ = 3 and R = 2. What is t₅?",
+     "options": [
+      "48",
+      "96",
+      "30",
+      "13"
+     ],
+     "answer": 1,
+     "why": "3 × 2⁵ = 96."
+    },
+    {
+     "q": "u₀ = 8 and u_{n+1} = −0.5 × u_{n}. The sequence is:",
+     "options": [
+      "increasing",
+      "decreasing",
+      "constant",
+      "oscillating and approaching 0"
+     ],
+     "answer": 3,
+     "why": "Signs alternate and the size halves each step."
+    }
+   ],
+   "written": [
+    {
+     "q": "A sequence is defined by t₀ = 7, t_{n+1} = t_{n} + 6.\na) Write the first four terms.\nb) Write the explicit rule for t_{n}.\nc) Find t₂₅.",
+     "marks": 4,
+     "tech": "free",
+     "hints": [
+      "Start at 7 and keep adding 6.",
+      "Use t_{n} = a + nd."
+     ],
+     "solution": "a) 7, 13, 19, 25 [1]\nb) t_{n} = 7 + 6n [1]\nc) t₂₅ = 7 + 6 × 25 [1] = 157 [1]"
+    },
+    {
+     "q": "A ball is dropped from 4 m. After each bounce it reaches 75% of its previous height.\na) Write a recurrence relation for h_{n}, the height in metres after the nth bounce.\nb) Find the height after the 3rd bounce.\nc) After which bounce does the height first fall below 0.5 m?",
+     "marks": 5,
+     "tech": "active",
+     "hints": [
+      "75% means multiply by 0.75, and h₀ = 4.",
+      "For c), list h_{n} on your calculator until a value is below 0.5."
+     ],
+     "solution": "a) h₀ = 4 [1], h_{n+1} = 0.75 × h_{n} [1]\nb) h₃ = 4 × 0.75³ = 1.6875 m [1]\nc) h₇ ≈ 0.534 and h₈ ≈ 0.400 [1], so it first falls below 0.5 m after the 8th bounce [1]"
+    },
+    {
+     "q": "Ari and Bea each start with $2000. Ari’s balance rises by $150 each month. Bea’s balance rises by 5% each month.\na) Write explicit rules for A_{n} and B_{n}, the balances after n months.\nb) Find Ari’s and Bea’s balances after 10 months.\nc) After how many months is Bea’s balance first greater than Ari’s? Justify using values.",
+     "marks": 6,
+     "tech": "active",
+     "hints": [
+      "One balance is arithmetic and the other geometric.",
+      "Make a table of both rules side by side and look for where they swap."
+     ],
+     "solution": "a) A_{n} = 2000 + 150n [1]; B_{n} = 2000 × 1.05^{n} [1]\nb) A₁₀ = $3500 and B₁₀ ≈ $3257.79 [1]\nc) At n = 16: A = $4400, B ≈ $4365.75 (Ari ahead) [1]. At n = 17: A = $4550, B ≈ $4584.04 [1]. Bea is first ahead after 17 months [1]."
+    }
+   ]
+  },
+  {
+   "id": "gm-finance",
+   "unit": 1,
+   "area": "Algebra, number and structure",
+   "title": "Financial mathematics",
+   "overview": "Apply percentages, GST, the unitary method, interest, depreciation and inflation to everyday money decisions. You also compare ways of paying, such as cash, cards, loans and buy now pay later.",
+   "notes": [
+    {
+     "h": "Percentages, GST and unit prices",
+     "b": "Increase by r%: multiply by 1 + r/100. Decrease by r%: multiply by 1 − r/100. Percentage change = (new − original) ÷ original × 100.\nGST is 10%. Add it by multiplying by 1.1. In a GST-inclusive price, GST = price ÷ 11.\nUnitary method: find the value of one unit (or 100 g) first, then compare or scale up."
+    },
+    {
+     "h": "Linear growth and decay",
+     "b": "The same dollar amount changes each period:\nV_{0} = P,  V_{n+1} = V_{n} ± d,  so V_{n} = P ± nd\n• Simple interest: d = P × r/100\n• Flat rate depreciation: d = a fixed percentage of the purchase price\n• Unit cost depreciation: d = cost per unit of use, and n = number of units (km, pages)"
+    },
+    {
+     "h": "Geometric growth and decay",
+     "b": "The same percentage of the current value applies each period:\nV_{n} = P × R^{n}\nCompound interest: R = 1 + r/(100 × k), where r is the annual rate and k the compounding periods per year; n counts periods. Reducing balance depreciation: R = 1 − r/100.\nInflation: a price after n years is P × (1 + i/100)^{n}. The spending power of an amount left unchanged is M ÷ (1 + i/100)^{n}."
+    },
+    {
+     "h": "Ways of paying, with a worked example",
+     "b": "Cash and debit cards use your own money. Credit cards charge interest if not paid in full by the due date. Personal loans add interest and fees. Buy now pay later splits the price into instalments and may charge late or account fees. Compare total cost and repayment timing.\nWorked example: $6000 invested at 4.8% p.a. compounding monthly for 2 years. R = 1 + 4.8/1200 = 1.004 and n = 24, so V = 6000 × 1.004^{24} ≈ $6603.29. Interest earned ≈ $603.29."
+    }
+   ],
+   "pitfalls": [
+    "Finding GST in an inclusive price by taking 10% of it. Divide by 11 instead.",
+    "Mixing up the annual rate and the period rate. For monthly compounding, divide the rate by 12 and count months.",
+    "Adding successive percentages: 20% off then 10% off is not 30% off. Multiply 0.8 × 0.9 = 0.72, which is 28% off."
+   ],
+   "cards": [
+    [
+     "GST in a price that includes GST",
+     "Price ÷ 11"
+    ],
+    [
+     "Price before GST",
+     "Inclusive price ÷ 1.1"
+    ],
+    [
+     "Percentage change",
+     "(new − original) ÷ original × 100"
+    ],
+    [
+     "Simple interest",
+     "I = PrT/100"
+    ],
+    [
+     "Value under flat rate depreciation",
+     "V_{n} = P − nd, where d is the fixed dollar loss per period."
+    ],
+    [
+     "Unit cost depreciation",
+     "Value falls by a set amount for each unit of use."
+    ],
+    [
+     "Compound interest rule",
+     "V_{n} = P × R^{n}, with R = 1 + (period rate)/100"
+    ],
+    [
+     "Reducing balance depreciation",
+     "V_{n} = P × (1 − r/100)^{n}"
+    ],
+    [
+     "Effect of inflation on spending power",
+     "A fixed sum buys less over time."
+    ],
+    [
+     "Unitary method",
+     "Find the value of one unit, then multiply to get what you need."
+    ]
+   ],
+   "mcq": [
+    {
+     "q": "A bill of $132 includes GST. How much is the GST?",
+     "options": [
+      "$13.20",
+      "$11.00",
+      "$12.00",
+      "$120.00"
+     ],
+     "answer": 2,
+     "why": "132 ÷ 11 = 12."
+    },
+    {
+     "q": "A $200 jacket is discounted by 20%, then a further 10% is taken off the sale price. What is the final price?",
+     "options": [
+      "$144",
+      "$140",
+      "$160",
+      "$156"
+     ],
+     "answer": 0,
+     "why": "200 × 0.8 × 0.9 = 144."
+    },
+    {
+     "q": "Which is the best value per 100 g?",
+     "options": [
+      "200 g for $1.90",
+      "500 g for $4.50",
+      "1.2 kg for $10.44",
+      "750 g for $6.30"
+     ],
+     "answer": 3,
+     "why": "750 g is 84c per 100 g, the lowest."
+    },
+    {
+     "q": "An investment earns 6% p.a. compounding monthly. Which relation models it (n in months)?",
+     "options": [
+      "V_{n+1} = 1.06 V_{n}",
+      "V_{n+1} = 1.005 V_{n}",
+      "V_{n+1} = V_{n} + 0.005",
+      "V_{n+1} = 1.5 V_{n}"
+     ],
+     "answer": 1,
+     "why": "The monthly rate is 6 ÷ 12 = 0.5%."
+    }
+   ],
+   "written": [
+    {
+     "q": "A shop buys a pair of headphones for $480 (excluding GST), marks it up by 35% and then adds 10% GST.\na) Find the retail price.\nb) In a sale the retail price is reduced by 15%. Find the sale price.",
+     "marks": 3,
+     "tech": "active",
+     "hints": [
+      "Each percentage change is a multiplication.",
+      "Use 1.35, then 1.1, then 0.85."
+     ],
+     "solution": "a) 480 × 1.35 = 648 [1]; 648 × 1.1 = $712.80 [1]\nb) 712.80 × 0.85 = $605.88 [1]"
+    },
+    {
+     "q": "A car is bought for $32 000.\na) Find its value after 5 years using flat rate depreciation of 12% p.a.\nb) Find its value after 5 years using reducing balance depreciation of 18% p.a.\nc) Which method gives the higher value after 5 years, and by how much?",
+     "marks": 5,
+     "tech": "active",
+     "hints": [
+      "Flat rate takes the same dollar amount off each year.",
+      "For reducing balance use 32 000 × 0.82^{5}."
+     ],
+     "solution": "a) d = 0.12 × 32 000 = $3840 [1]; V₅ = 32 000 − 5 × 3840 = $12 800 [1]\nb) V₅ = 32 000 × 0.82⁵ [1] ≈ $11 863.67 [1]\nc) Flat rate is higher, by about $936.33 [1]"
+    },
+    {
+     "q": "A laptop costs $2400.\na) Paying cash earns a 5% discount. Find the cash price.\nb) A loan instead charges simple interest of 9% p.a. on $2400 for 2 years, repaid in 24 equal monthly instalments. Find each instalment.\nc) Sam instead invests the cash price from a) at 4.5% p.a. compounding annually and buys in 3 years. With inflation of 3% p.a. on the laptop price, will the investment be enough? Show working.",
+     "marks": 7,
+     "tech": "active",
+     "hints": [
+      "For b), find total interest first, then total repaid ÷ 24.",
+      "For c), grow both amounts for 3 years with their own ratios, then compare."
+     ],
+     "solution": "a) 2400 × 0.95 = $2280 [1]\nb) Interest = 2400 × 0.09 × 2 = $432 [1]; instalment = 2832 ÷ 24 = $118 [1]\nc) Investment: 2280 × 1.045³ ≈ $2601.86 [1]. Laptop price: 2400 × 1.03³ ≈ $2622.54 [1]. The investment is not enough [1]; Sam is short by about $20.69 [1]."
+    }
+   ]
+  },
+  {
+   "id": "gm-linear",
+   "unit": 1,
+   "area": "Functions, relations and graphs",
+   "title": "Linear functions, models, simultaneous equations and piecewise graphs",
+   "overview": "Graph and interpret straight lines, solve linear and simultaneous equations, and build models from worded situations. Line segment and step graphs model charges, tax scales and pay rates.",
+   "notes": [
+    {
+     "h": "Straight lines",
+     "b": "In y = a + bx, a is the y-intercept (initial value) and b is the gradient (rate of change). Gradient = (y_{2} − y_{1}) ÷ (x_{2} − x_{1}).\nFor a relation such as Ax + By = C, find the intercepts: set x = 0, then set y = 0, and rule a line through the two points.\nA model needs a domain: the x-values for which it makes sense."
+    },
+    {
+     "h": "Simultaneous equations",
+     "b": "The solution is the point where two lines cross.\n• Substitution: make one variable the subject and substitute.\n• Elimination: add or subtract multiples of the equations to remove a variable.\n• Technology: graph and find the intersection, or use the solve function.\nDefine your variables in words, write two equations, solve, then check in both. Parallel lines have no solution."
+    },
+    {
+     "h": "Piecewise linear graphs",
+     "b": "A line segment graph uses different linear rules over different intervals, such as filling a tank at two rates or a tax scale. A step graph is made of horizontal segments, such as parking charges. A filled circle means the endpoint is included; an open circle means it is not. At a boundary, read the value from the filled circle."
+    },
+    {
+     "h": "Worked example",
+     "b": "A plumber charges an $80 call-out fee plus $95 per hour, so C = 80 + 95h for h > 0.\nA 3 hour job costs 80 + 95 × 3 = $365.\nAnother plumber charges C = 140 + 75h. They cost the same when\n80 + 95h = 140 + 75h\n20h = 60, so h = 3.\nFor jobs longer than 3 hours, the second plumber is cheaper."
+    }
+   ],
+   "pitfalls": [
+    "Swapping gradient and intercept. The number multiplying x is the rate; the constant is the starting value.",
+    "Giving an interpretation with no units or context. Say, for example, “cost rises by $1.80 for each extra kilometre”.",
+    "Using the wrong piece of a piecewise model. Check which interval the input is in, including the endpoints."
+   ],
+   "cards": [
+    [
+     "Gradient formula",
+     "(y₂ − y₁) ÷ (x₂ − x₁)"
+    ],
+    [
+     "Meaning of a in y = a + bx",
+     "The value of y when x = 0 (initial value or fixed charge)."
+    ],
+    [
+     "Meaning of b in y = a + bx",
+     "The change in y for each 1 unit increase in x."
+    ],
+    [
+     "Finding the x-intercept",
+     "Set y = 0 and solve for x."
+    ],
+    [
+     "Solution of simultaneous equations on a graph",
+     "The point of intersection."
+    ],
+    [
+     "Simultaneous lines with no solution",
+     "Parallel lines: same gradient, different intercepts."
+    ],
+    [
+     "Domain of a model",
+     "The input values for which the model is sensible."
+    ],
+    [
+     "Step graph",
+     "Horizontal segments: output is constant over each interval."
+    ],
+    [
+     "Filled vs open circle",
+     "Filled: point included. Open: point not included."
+    ],
+    [
+     "Negative gradient",
+     "y decreases as x increases."
+    ]
+   ],
+   "mcq": [
+    {
+     "q": "What is the gradient of the line through (2, 5) and (6, 13)?",
+     "options": [
+      "0.5",
+      "2",
+      "4",
+      "8"
+     ],
+     "answer": 1,
+     "why": "(13 − 5) ÷ (6 − 2) = 2."
+    },
+    {
+     "q": "Where does 3x + 4y = 24 cross the x-axis?",
+     "options": [
+      "(6, 0)",
+      "(0, 6)",
+      "(3, 0)",
+      "(8, 0)"
+     ],
+     "answer": 3,
+     "why": "Set y = 0: 3x = 24."
+    },
+    {
+     "q": "Solve x + y = 10 and x − y = 4.",
+     "options": [
+      "x = 7, y = 3",
+      "x = 3, y = 7",
+      "x = 6, y = 4",
+      "x = 8, y = 2"
+     ],
+     "answer": 0,
+     "why": "Adding gives 2x = 14."
+    },
+    {
+     "q": "Parking costs $5 for 0 < t ≤ 1, $9 for 1 < t ≤ 2 and $14 for 2 < t ≤ 4 (t in hours). What does exactly 2 hours cost?",
+     "options": [
+      "$5",
+      "$14",
+      "$9",
+      "$23"
+     ],
+     "answer": 2,
+     "why": "t = 2 is included in the second step."
+    }
+   ],
+   "written": [
+    {
+     "q": "A taxi charges a $4.20 flagfall plus $1.80 per kilometre.\na) Write a rule for the cost C dollars of a d kilometre trip.\nb) Find the cost of a 12 km trip.\nc) How far can you travel for $33?",
+     "marks": 3,
+     "tech": "free",
+     "hints": [
+      "The flagfall is the fixed part.",
+      "For c), solve 4.20 + 1.80d = 33."
+     ],
+     "solution": "a) C = 4.20 + 1.80d [1]\nb) C = 4.20 + 1.80 × 12 = $25.80 [1]\nc) 1.80d = 28.80, d = 16 km [1]"
+    },
+    {
+     "q": "A theatre sold 240 tickets for a total of $3690. Adult tickets cost $18 and child tickets cost $11. Use simultaneous equations to find how many of each were sold.",
+     "marks": 4,
+     "tech": "active",
+     "hints": [
+      "Let a = number of adult tickets and c = number of child tickets.",
+      "One equation counts tickets; the other counts money."
+     ],
+     "solution": "a + c = 240 [1] and 18a + 11c = 3690 [1]. Substituting c = 240 − a gives 7a + 2640 = 3690, so a = 150 [1] and c = 90. There were 150 adult and 90 child tickets [1]."
+    },
+    {
+     "q": "A made-up tax scale for annual income I dollars:\n• 0 to 18 000: no tax\n• over 18 000 to 45 000: 16c for each $1 over 18 000\n• over 45 000: $4320 plus 30c for each $1 over 45 000\na) Find the tax on $38 000.\nb) Find the tax on $62 000, and express it as a percentage of income to 1 decimal place.\nc) A person pays $12 000 tax. Find their income.",
+     "marks": 6,
+     "tech": "active",
+     "hints": [
+      "Decide which bracket each income is in, and tax only the amount above the threshold.",
+      "For c), $12 000 is more than $4320, so set up an equation using the top rule."
+     ],
+     "solution": "a) 0.16 × 20 000 = $3200 [1]\nb) 4320 + 0.30 × 17 000 = $9420 [1]; 9420 ÷ 62 000 × 100 ≈ 15.2% [1]\nc) 4320 + 0.30(I − 45 000) = 12 000 [1]; I − 45 000 = 25 600 [1]; I = $70 600 [1]"
+    }
+   ]
+  },
+  {
+   "id": "gm-matrices",
+   "unit": 1,
+   "area": "Discrete mathematics",
+   "title": "Matrices",
+   "overview": "Use rectangular arrays to store information and calculate with it. Matrices are applied to costing, communication networks, simultaneous equations and simple population models.",
+   "notes": [
+    {
+     "h": "Order, types and arithmetic",
+     "b": "A matrix with m rows and n columns has order m × n. Types: row, column, square, zero and identity (I has 1s on the leading diagonal, 0s elsewhere).\nAdd or subtract only matrices of the same order, element by element. A scalar multiplies every element.\nAB exists only if columns of A = rows of B. Then (m × n)(n × p) gives m × p. Each entry is a row of A multiplied term by term with a column of B and added. Usually AB ≠ BA. Only square matrices can be raised to a power."
+    },
+    {
+     "h": "Determinant and inverse",
+     "b": "For A = [[a,b],[c,d]], det(A) = ad − bc. If det(A) ≠ 0,\nA^{−1} = (1 ÷ det(A)) × [[d,−b],[−c,a]]\nand AA^{−1} = I. If det(A) = 0 there is no inverse.\nSimultaneous equations can be written AX = B, so X = A^{−1}B."
+    },
+    {
+     "h": "Communication and transition matrices",
+     "b": "In a communication matrix, a 1 means one person (row) can contact another (column). The square of the matrix counts two-step links through a third person.\nIn a transition matrix T (columns = from, rows = to), each column adds to 1. The state after each period is S_{n+1} = TS_{n}, so S_{n} = T^{n}S_{0}. For a regular T (some power has all positive entries) the states settle to a steady state."
+    },
+    {
+     "h": "Worked example",
+     "b": "A café sells 30 coffees and 20 muffins on Monday, and 40 coffees and 15 muffins on Tuesday. Coffee costs $5 and a muffin $4.\nSales Q = [[30,20],[40,15]] and prices P = [[5],[4]].\nQP = [[30×5 + 20×4],[40×5 + 15×4]] = [[230],[260]]\nTakings were $230 on Monday and $260 on Tuesday."
+    }
+   ],
+   "pitfalls": [
+    "Multiplying matrices element by element. Multiply rows by columns and check the orders first.",
+    "Writing BX or BA⁻¹ when solving AX = B. The inverse goes on the left: X = A⁻¹B.",
+    "Building a transition matrix the wrong way round. Columns are “from”, rows are “to”, and each column sums to 1."
+   ],
+   "cards": [
+    [
+     "Order of a matrix",
+     "Number of rows × number of columns."
+    ],
+    [
+     "When can you add two matrices?",
+     "Only when they have the same order."
+    ],
+    [
+     "When is AB defined?",
+     "When the number of columns of A equals the number of rows of B."
+    ],
+    [
+     "2 × 2 identity matrix",
+     "[[1,0],[0,1]]"
+    ],
+    [
+     "Determinant of [[a,b],[c,d]]",
+     "ad − bc"
+    ],
+    [
+     "Inverse of [[a,b],[c,d]]",
+     "(1/(ad − bc)) × [[d,−b],[−c,a]]"
+    ],
+    [
+     "When does a matrix have no inverse?",
+     "When its determinant is 0 (or it is not square)."
+    ],
+    [
+     "Solving AX = B",
+     "X = A^{−1}B"
+    ],
+    [
+     "What M² shows for a communication matrix M",
+     "The number of two-step communication links."
+    ],
+    [
+     "State after n transitions",
+     "S_{n} = T^{n}S_{0}"
+    ]
+   ],
+   "mcq": [
+    {
+     "q": "A is a 2 × 3 matrix and B is a 3 × 4 matrix. The order of AB is:",
+     "options": [
+      "3 × 3",
+      "4 × 2",
+      "2 × 4",
+      "not defined"
+     ],
+     "answer": 2,
+     "why": "Outer numbers give the order: 2 × 4."
+    },
+    {
+     "q": "Find det [[3,2],[4,5]].",
+     "options": [
+      "7",
+      "23",
+      "−7",
+      "2"
+     ],
+     "answer": 0,
+     "why": "3 × 5 − 2 × 4 = 7."
+    },
+    {
+     "q": "[[1,2],[3,4]] × [[5],[6]] equals:",
+     "options": [
+      "[[5],[24]]",
+      "[[17],[39]]",
+      "[[23],[34]]",
+      "[[15],[42]]"
+     ],
+     "answer": 1,
+     "why": "1×5 + 2×6 = 17 and 3×5 + 4×6 = 39."
+    },
+    {
+     "q": "Which matrix has no inverse?",
+     "options": [
+      "[[1,0],[0,1]]",
+      "[[2,1],[1,1]]",
+      "[[3,5],[1,2]]",
+      "[[4,2],[6,3]]"
+     ],
+     "answer": 3,
+     "why": "4×3 − 2×6 = 0."
+    }
+   ],
+   "written": [
+    {
+     "q": "A = [[2,1],[3,4]] and B = [[0,5],[−1,2]].\na) Find 2A − B.\nb) Find AB.",
+     "marks": 4,
+     "tech": "free",
+     "hints": [
+      "For 2A, double every element before subtracting.",
+      "For AB, multiply each row of A by each column of B."
+     ],
+     "solution": "a) 2A = [[4,2],[6,8]] [1], so 2A − B = [[4,−3],[7,6]] [1]\nb) AB = [[−1,12],[−4,23]] [2: one for each correct row]"
+    },
+    {
+     "q": "3 coffees and 2 muffins cost $22. 5 coffees and 4 muffins cost $39.\na) Write the information as a matrix equation AX = B.\nb) Find det(A) and A^{−1}.\nc) Hence find the price of each item.",
+     "marks": 5,
+     "tech": "free",
+     "hints": [
+      "Let x be the coffee price and y the muffin price.",
+      "Swap the leading diagonal, change the signs of the others, divide by the determinant."
+     ],
+     "solution": "a) [[3,2],[5,4]] × [[x],[y]] = [[22],[39]] [1]\nb) det(A) = 12 − 10 = 2 [1]; A^{−1} = (1/2) × [[4,−2],[−5,3]] [1]\nc) X = A^{−1}B = (1/2) × [[10],[7]] [1], so a coffee costs $5 and a muffin $3.50 [1]"
+    },
+    {
+     "q": "Each month, 90% of Gym A members stay with A and 10% move to Gym B. 80% of Gym B members stay and 20% move to A. At the start A has 300 members and B has 600. No one else joins or leaves.\na) Write the transition matrix T (order A, B) and initial state S_{0}.\nb) Find the numbers at each gym after 2 months.\nc) Find the long-term (steady state) numbers and explain your method.",
+     "marks": 7,
+     "tech": "active",
+     "hints": [
+      "Each column of T describes where one gym’s members go.",
+      "In the steady state the number moving from A to B equals the number moving from B to A."
+     ],
+     "solution": "a) T = [[0.9,0.2],[0.1,0.8]] [1], S_{0} = [[300],[600]] [1]\nb) S_{1} = [[390],[510]] [1]; S_{2} = [[453],[447]] [1], so 453 at A and 447 at B.\nc) Steady: 0.1a = 0.2b, so a = 2b [1]. With a + b = 900 [1], a = 600 and b = 300 [1]. (A high power such as T^{50}S_{0} gives the same result.)"
+    }
+   ]
+  },
+  {
+   "id": "gm-bivariate",
+   "unit": 2,
+   "area": "Data analysis, probability and statistics",
+   "title": "Relationships between two numerical variables",
+   "overview": "Use scatterplots to describe the association between two numerical variables. Fit a line of good fit by eye, interpret it in context and judge how reliable its predictions are.",
+   "notes": [
+    {
+     "h": "Variables and scatterplots",
+     "b": "The explanatory variable (x, horizontal) is used to explain or predict the response variable (y, vertical). For example, hours of sunlight (explanatory) and plant height (response).\nDescribe an association using three words plus context:\n• direction: positive or negative\n• form: linear or non-linear\n• strength: strong, moderate or weak (how tightly points cluster)\nAlso mention unusual points."
+    },
+    {
+     "h": "Line of good fit",
+     "b": "Rule a line that follows the trend with a similar spread of points on each side. To find its equation y = a + bx, pick two points ON THE LINE that are far apart, calculate b = (y_{2} − y_{1}) ÷ (x_{2} − x_{1}), then substitute one point to find a.\nSlope: the predicted change in y for each 1 unit increase in x. Intercept: the predicted y when x = 0, which may not be meaningful."
+    },
+    {
+     "h": "Predictions and causation",
+     "b": "Interpolation predicts within the range of the x data and is usually more reliable, especially if the association is strong. Extrapolation predicts outside the range and assumes the trend continues, so treat it with caution.\nAssociation does not prove causation. A third variable may drive both (hot weather raises both ice cream sales and drownings), or the link may be coincidence. A controlled experiment is needed to show cause."
+    },
+    {
+     "h": "Worked example",
+     "b": "A line of good fit for height h (cm) against age t (years), for children aged 4 to 10, passes through (4, 103) and (10, 139).\nb = (139 − 103) ÷ (10 − 4) = 6\n103 = a + 6 × 4, so a = 79\nh = 79 + 6t\nHeight increases by about 6 cm per year. At age 7, h = 121 cm (interpolation). At age 30 it predicts 259 cm, which shows the danger of extrapolation."
+    }
+   ],
+   "pitfalls": [
+    "Choosing two data points that are not on your line when finding its equation. Use points on the line itself.",
+    "Writing “x causes y” from a scatterplot. Say “is associated with”.",
+    "Interpreting the slope without “for each 1 unit increase” and “on average” or “predicted”."
+   ],
+   "cards": [
+    [
+     "Explanatory variable",
+     "The variable used to explain or predict; plotted on the x-axis."
+    ],
+    [
+     "Response variable",
+     "The variable being predicted; plotted on the y-axis."
+    ],
+    [
+     "Three features of an association",
+     "Direction, form and strength."
+    ],
+    [
+     "Positive association",
+     "y tends to increase as x increases."
+    ],
+    [
+     "Negative association",
+     "y tends to decrease as x increases."
+    ],
+    [
+     "Interpreting slope",
+     "Predicted change in y for each 1 unit increase in x."
+    ],
+    [
+     "Interpreting the y-intercept",
+     "Predicted y when x = 0 (check that it makes sense)."
+    ],
+    [
+     "Interpolation",
+     "Predicting within the range of the data."
+    ],
+    [
+     "Extrapolation",
+     "Predicting outside the range of the data; less reliable."
+    ],
+    [
+     "Association vs causation",
+     "An association alone does not show that one variable causes the other."
+    ]
+   ],
+   "mcq": [
+    {
+     "q": "In a study of whether fertiliser amount affects crop yield, the explanatory variable is:",
+     "options": [
+      "amount of fertiliser",
+      "crop yield",
+      "the farmer",
+      "the size of the scatterplot"
+     ],
+     "answer": 0,
+     "why": "Fertiliser is used to explain changes in yield."
+    },
+    {
+     "q": "Points fall close to a straight line sloping downwards. The association is:",
+     "options": [
+      "weak positive linear",
+      "strong positive linear",
+      "strong negative linear",
+      "strong negative non-linear"
+     ],
+     "answer": 2,
+     "why": "Downwards is negative; close to a line is strong and linear."
+    },
+    {
+     "q": "A line of good fit is y = 12 + 3.5x. Predict y when x = 8.",
+     "options": [
+      "23.5",
+      "40",
+      "99.5",
+      "28"
+     ],
+     "answer": 1,
+     "why": "12 + 3.5 × 8 = 40."
+    },
+    {
+     "q": "Data were collected for x from 10 to 50. Which prediction is extrapolation?",
+     "options": [
+      "x = 12",
+      "x = 30",
+      "x = 49",
+      "x = 65"
+     ],
+     "answer": 3,
+     "why": "65 is outside the data range."
+    }
+   ],
+   "written": [
+    {
+     "q": "A line of good fit of test score S against hours of study h passes through (2, 54) and (8, 84).\na) Find its equation.\nb) Predict the score for 5 hours of study.",
+     "marks": 3,
+     "tech": "free",
+     "hints": [
+      "Find the slope first.",
+      "Substitute (2, 54) into S = a + bh."
+     ],
+     "solution": "a) b = 30 ÷ 6 = 5 [1]; 54 = a + 10 gives a = 44, so S = 44 + 5h [1]\nb) S = 44 + 25 = 69 [1]"
+    },
+    {
+     "q": "Daily maximum temperature (°C) and ice creams sold, as (temperature, sales):\n(18, 40), (20, 52), (23, 63), (25, 75), (28, 86), (30, 98), (33, 108)\nA line of good fit is N = −40 + 4.5T.\na) Describe the association.\nb) Interpret the slope.\nc) Predict sales at 26 °C.\nd) Predict sales at 10 °C and comment on reliability.",
+     "marks": 5,
+     "tech": "active",
+     "hints": [
+      "Think direction, form and strength.",
+      "Check whether 10 °C is inside the range 18 °C to 33 °C."
+     ],
+     "solution": "a) Strong, positive, linear association between temperature and ice cream sales [1]\nb) On average, sales increase by 4.5 ice creams for each 1 °C rise [1]\nc) N = −40 + 4.5 × 26 = 77 [1]\nd) N = 5 [1]; unreliable because it is extrapolation below the data range [1]"
+    },
+    {
+     "q": "For students who studied from 1 to 7 hours, a line of good fit is Score = 48 + 6.5h (scores are out of 100).\na) A student studied 5 hours and scored 86. How far above the predicted score is this?\nb) How many hours, to 1 decimal place, predict a score of 75?\nc) Find the prediction for 12 hours and explain why it is not sensible.\nd) A classmate says the data prove that studying causes higher scores. Comment.",
+     "marks": 6,
+     "tech": "active",
+     "hints": [
+      "For b), solve 48 + 6.5h = 75.",
+      "For d), think of other variables that could affect both study time and score."
+     ],
+     "solution": "a) Predicted 48 + 32.5 = 80.5 [1], so 5.5 marks above [1]\nb) h = 27 ÷ 6.5 ≈ 4.2 hours [1]\nc) 126 [1], which exceeds 100; it is extrapolation and the linear trend cannot continue [1]\nd) Not proven: the data show association only; factors such as prior knowledge or motivation may affect both [1]"
+    }
+   ]
+  },
+  {
+   "id": "gm-networks",
+   "unit": 2,
+   "area": "Discrete mathematics",
+   "title": "Graphs and networks",
+   "overview": "Model connections with vertices and edges, and describe planar graphs and ways of travelling through them. Weighted networks are used to find shortest paths and minimum spanning trees.",
+   "notes": [
+    {
+     "h": "Language of graphs",
+     "b": "A graph has vertices joined by edges. A loop joins a vertex to itself. The degree of a vertex counts edge ends (a loop adds 2), so sum of degrees = 2 × number of edges.\nConnected: every vertex can be reached from every other. A bridge is an edge whose removal disconnects the graph. Isomorphic graphs have the same connections, drawn differently. An adjacency matrix records the number of edges between each pair of vertices. A digraph has directed edges."
+    },
+    {
+     "h": "Planar graphs",
+     "b": "A planar graph can be drawn with no edges crossing. For a connected planar graph, Euler’s formula is\nv − e + f = 2\nwhere f counts faces (regions), including the outside region."
+    },
+    {
+     "h": "Travelling through graphs",
+     "b": "• Walk: any route along edges\n• Trail: no repeated edge\n• Path: no repeated vertex\n• Circuit: a trail that starts and ends at the same vertex\n• Cycle: a path that returns to its start\nAn Eulerian trail uses every edge once: it exists in a connected graph with exactly 0 or 2 odd-degree vertices. An Eulerian circuit needs all degrees even."
+    },
+    {
+     "h": "Networks, with a worked example",
+     "b": "Shortest path (Units 1 and 2): find it by inspection, comparing sensible routes and recording totals. A tree is connected with no cycles; a spanning tree joins all n vertices with n − 1 edges.\nPrim’s algorithm: start anywhere, repeatedly add the cheapest edge joining a new vertex. Kruskal’s: add edges from cheapest up, skipping any that form a cycle.\nWorked example: edges AB 3, AC 5, BC 4, BD 7, CD 2. Kruskal picks CD 2, AB 3, BC 4. Minimum total = 9."
+    }
+   ],
+   "pitfalls": [
+    "Forgetting the outside face in Euler’s formula.",
+    "Confusing shortest path with minimum spanning tree. One joins two points; the other links every point as cheaply as possible.",
+    "Counting a loop as degree 1. It adds 2 to the degree."
+   ],
+   "cards": [
+    [
+     "Degree of a vertex",
+     "The number of edge ends at it; a loop counts 2."
+    ],
+    [
+     "Sum of all degrees",
+     "2 × number of edges"
+    ],
+    [
+     "Euler’s formula",
+     "v − e + f = 2 (connected planar graph)"
+    ],
+    [
+     "Bridge",
+     "An edge whose removal disconnects the graph."
+    ],
+    [
+     "Trail vs path",
+     "A trail repeats no edge; a path repeats no vertex."
+    ],
+    [
+     "Condition for an Eulerian circuit",
+     "Connected, with every vertex of even degree."
+    ],
+    [
+     "Condition for an Eulerian trail (open)",
+     "Connected, with exactly two odd-degree vertices; it starts and ends at them."
+    ],
+    [
+     "Tree",
+     "A connected graph with no cycles; edges = vertices − 1."
+    ],
+    [
+     "Prim’s algorithm",
+     "Grow one tree by adding the cheapest edge to a new vertex."
+    ],
+    [
+     "Isomorphic graphs",
+     "Graphs with identical connections, though they may look different."
+    ]
+   ],
+   "mcq": [
+    {
+     "q": "A connected planar graph has 7 vertices and 11 edges. How many faces does it have?",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "16"
+     ],
+     "answer": 2,
+     "why": "f = 2 − 7 + 11 = 6."
+    },
+    {
+     "q": "The degrees of a graph’s vertices are 2, 3, 3, 4, 4. How many edges are there?",
+     "options": [
+      "8",
+      "16",
+      "5",
+      "10"
+     ],
+     "answer": 0,
+     "why": "16 ÷ 2 = 8."
+    },
+    {
+     "q": "How many edges are in a spanning tree of a connected graph with 9 vertices?",
+     "options": [
+      "9",
+      "8",
+      "10",
+      "18"
+     ],
+     "answer": 1,
+     "why": "A tree has n − 1 edges."
+    },
+    {
+     "q": "A connected graph has an Eulerian trail but no Eulerian circuit. The number of odd-degree vertices is:",
+     "options": [
+      "0",
+      "1",
+      "4",
+      "2"
+     ],
+     "answer": 3,
+     "why": "Exactly two odd vertices."
+    }
+   ],
+   "written": [
+    {
+     "q": "A graph has vertices A, B, C, D and edges AB, AC, BC, BD, CD and a loop at D.\na) State the degree of each vertex.\nb) Write the adjacency matrix (order A, B, C, D).\nc) Does an Eulerian trail exist? Explain.",
+     "marks": 4,
+     "tech": "free",
+     "hints": [
+      "The loop adds 2 to the degree of D but appears as 1 in the matrix.",
+      "Count the odd-degree vertices."
+     ],
+     "solution": "a) A 2, B 3, C 3, D 4 [1]\nb) [[0,1,1,0],[1,0,1,1],[1,1,0,1],[0,1,1,1]] [2: one for the edges, one for the loop entry]\nc) Yes: exactly two odd vertices, B and C, so a trail starts at one and ends at the other [1]"
+    },
+    {
+     "q": "A network of walking tracks (lengths in km):\nAB 4, AC 2, BC 1, BD 5, CD 8, CE 7, DE 2, DF 6, EF 3\na) Find the shortest path from A to F and its length.\nb) Find a minimum spanning tree for laying drainage along the tracks, and its total length.",
+     "marks": 5,
+     "tech": "free",
+     "hints": [
+      "Record the shortest distance from A to each vertex, working outwards.",
+      "For b), take edges from shortest up, skipping any that close a cycle. You need 5."
+     ],
+     "solution": "a) Shortest distances: C 2, B 3, D 8, E 9 [1]. Path A–C–E–F [1], length 12 km [1]\nb) Choose BC 1, AC 2, DE 2, EF 3, (skip AB 4), BD 5 [1]; total 13 km [1]"
+    },
+    {
+     "q": "A connected planar graph has 8 vertices, each of degree 3.\na) Find the number of edges.\nb) Find the number of faces.\nc) Explain why it has no Eulerian trail.\nd) Find the minimum number of extra edges (repeats allowed) needed so that an Eulerian circuit exists, and the total edges then.",
+     "marks": 6,
+     "tech": "free",
+     "hints": [
+      "Use the sum of the degrees.",
+      "Each new edge can change two odd vertices to even."
+     ],
+     "solution": "a) Sum of degrees = 24, so e = 12 [1]\nb) f = 2 − 8 + 12 [1] = 6 [1]\nc) All 8 vertices have odd degree; a trail allows only 0 or 2 [1]\nd) Each edge fixes at most two odd vertices, so at least 4 edges are needed [1]; total 16 edges, for example by joining the 8 vertices in 4 pairs [1]"
+    }
+   ]
+  },
+  {
+   "id": "gm-variation",
+   "unit": 2,
+   "area": "Functions, relations and graphs",
+   "title": "Variation, transformations to linearity and log scales",
+   "overview": "Model direct and inverse variation and straighten curved data by transforming a variable. Base 10 logarithmic scales handle quantities that span several orders of magnitude.",
+   "notes": [
+    {
+     "h": "Direct and inverse variation",
+     "b": "Direct: y ∝ x means y = kx. The ratio y/x is constant and the graph is a straight line through the origin.\nInverse: y ∝ 1/x means y = k/x. The product xy is constant and the graph is a decreasing curve (for positive values).\nMethod: find k from one known pair, write the rule, then solve."
+    },
+    {
+     "h": "Transformations to linearity",
+     "b": "If y against x is curved, transform x and plot y against the new variable:\n• y = kx² + c: plot y against x²\n• y = k/x: plot y against 1/x\n• y = k log_{10}(x) + c: plot y against log_{10}(x)\nIf the new plot is linear, its gradient is k and its vertical intercept is c (0 for y = k/x). On a CAS, make a new list of transformed values and check the plot."
+    },
+    {
+     "h": "Logarithmic (base 10) scales",
+     "b": "log_{10}(x) is the power of 10 that gives x: log_{10}(1000) = 3, and if log_{10}(x) = 2.4 then x = 10^{2.4}. On a log scale, each step of 1 means × 10. A difference of d units means a ratio of 10^{d}. Earthquake magnitude, sound level and pH are based on log scales."
+    },
+    {
+     "h": "Worked example",
+     "b": "The braking distance d metres varies directly with the square of speed v km/h: d = kv². A car at 60 km/h needs 18 m.\n18 = k × 3600, so k = 0.005.\nAt 100 km/h: d = 0.005 × 10 000 = 50 m.\nNote that speed rose by a factor of 5/3, but distance rose by (5/3)² ≈ 2.8."
+    }
+   ],
+   "pitfalls": [
+    "Assuming any decreasing relationship is inverse variation. Check that xy is constant.",
+    "Forgetting to transform the x-value when predicting. In y = 2x² + 3, substitute x², not x.",
+    "Reading equal steps on a log scale as equal differences. They are equal multiples."
+   ],
+   "cards": [
+    [
+     "Direct variation",
+     "y = kx; y/x is constant."
+    ],
+    [
+     "Inverse variation",
+     "y = k/x; xy is constant."
+    ],
+    [
+     "Graph of direct variation",
+     "Straight line through (0, 0)."
+    ],
+    [
+     "Transformation for y = kx² + c",
+     "Plot y against x²."
+    ],
+    [
+     "Transformation for y = k/x",
+     "Plot y against 1/x."
+    ],
+    [
+     "Transformation for y = k log₁₀x + c",
+     "Plot y against log₁₀x."
+    ],
+    [
+     "log₁₀(100 000)",
+     "5"
+    ],
+    [
+     "If log₁₀x = 2",
+     "x = 100"
+    ],
+    [
+     "A difference of 3 on a base 10 log scale",
+     "A factor of 10³ = 1000."
+    ],
+    [
+     "Constant of variation",
+     "k, found by substituting one known pair of values."
+    ]
+   ],
+   "mcq": [
+    {
+     "q": "y varies directly with x, and y = 18 when x = 4. Find y when x = 10.",
+     "options": [
+      "24",
+      "7.2",
+      "45",
+      "40"
+     ],
+     "answer": 2,
+     "why": "k = 4.5, so y = 45."
+    },
+    {
+     "q": "6 workers finish a job in 10 days. At the same rate, how long do 4 workers take?",
+     "options": [
+      "15 days",
+      "8 days",
+      "12 days",
+      "6.7 days"
+     ],
+     "answer": 0,
+     "why": "Workers × days = 60."
+    },
+    {
+     "q": "Which plot should be linear if y = k/x?",
+     "options": [
+      "y against x²",
+      "y against 1/x",
+      "y against log₁₀x",
+      "y² against x"
+     ],
+     "answer": 1,
+     "why": "y = k × (1/x)."
+    },
+    {
+     "q": "On a base 10 log scale, A reads 6 and B reads 3. How many times larger is A’s quantity?",
+     "options": [
+      "2",
+      "3",
+      "30",
+      "1000"
+     ],
+     "answer": 3,
+     "why": "10^{6−3} = 1000."
+    }
+   ],
+   "written": [
+    {
+     "q": "The current I amps varies inversely with resistance R ohms. I = 4 when R = 6.\na) Find the rule.\nb) Find I when R = 16.\nc) Find R when I = 3.",
+     "marks": 4,
+     "tech": "free",
+     "hints": [
+      "Inverse variation means I = k/R.",
+      "k = I × R."
+     ],
+     "solution": "a) k = 4 × 6 = 24 [1], so I = 24/R [1]\nb) I = 24 ÷ 16 = 1.5 A [1]\nc) R = 24 ÷ 3 = 8 ohms [1]"
+    },
+    {
+     "q": "Data:\nx: 1, 2, 3, 4, 5\ny: 5, 11, 21, 35, 53\na) Show that y is not linear in x.\nb) Apply an x² transformation and find the rule y = kx² + c.\nc) Predict y when x = 7.",
+     "marks": 5,
+     "tech": "active",
+     "hints": [
+      "Look at the differences between successive y-values.",
+      "List the x² values, then find the gradient of y against x²."
+     ],
+     "solution": "a) Differences are 6, 10, 14, 18: not constant [1]\nb) x²: 1, 4, 9, 16, 25 [1]. k = (53 − 5) ÷ (25 − 1) = 2 [1]; c = 5 − 2 = 3, so y = 2x² + 3 [1]\nc) y = 2 × 49 + 3 = 101 [1]"
+    },
+    {
+     "q": "Data:\nx: 1, 10, 100, 1000\ny: 4, 7, 10, 13\na) Find the rule y = k log_{10}(x) + c.\nb) Predict y when x = 10 000.\nc) Find x when y = 8.5, to 1 decimal place.\nd) By what factor must x be multiplied to raise y by 6?",
+     "marks": 6,
+     "tech": "active",
+     "hints": [
+      "Find log₁₀x for each x first.",
+      "For d), how many units must log₁₀x increase for y to rise by 6?"
+     ],
+     "solution": "a) log₁₀x = 0, 1, 2, 3 [1]; gradient k = 3 and c = 4, so y = 3 log₁₀x + 4 [1]\nb) y = 3 × 4 + 4 = 16 [1]\nc) log₁₀x = 1.5 [1], x = 10^{1.5} ≈ 31.6 [1]\nd) log₁₀x must rise by 2, so x is multiplied by 100 [1]"
+    }
+   ]
+  },
+  {
+   "id": "gm-measurement",
+   "unit": 2,
+   "area": "Space and measurement",
+   "title": "Measurement, accuracy, similarity and scale",
+   "overview": "Calculate perimeter, area, surface area, volume and capacity of simple and composite shapes, with sensible rounding and units. Linear scale factors connect the lengths, areas and volumes of similar objects.",
+   "notes": [
+    {
+     "h": "Units and accuracy",
+     "b": "1 m = 100 cm = 1000 mm. Square the factor for area (1 m² = 10 000 cm²) and cube it for volume (1 m³ = 1 000 000 cm³). 1 cm³ = 1 mL and 1 m³ = 1000 L.\nExact answers keep π or surds; approximate answers are rounded. Significant figures start at the first non-zero digit: 0.004560 has 4. Scientific notation: a × 10^{n} with 1 ≤ a < 10."
+    },
+    {
+     "h": "Perimeter and area",
+     "b": "Triangle ½bh; parallelogram bh; trapezium ½(a + b)h; circle area πr², circumference 2πr.\nArc length = πrθ/180. Sector area = πr²θ/360 (θ in degrees). The perimeter of a sector also includes two radii."
+    },
+    {
+     "h": "Volume and surface area",
+     "b": "Prism or cylinder: V = base area × height. Pyramid or cone: V = ⅓ × base area × height. Sphere: V = (4/3)πr³, A = 4πr².\nClosed cylinder: A = 2πr² + 2πrh. Cone curved surface: πrs, where s = √(r² + h²). In a box, the long diagonal is √(l² + w² + h²). For composite solids, count only exposed faces."
+    },
+    {
+     "h": "Similarity and scale, with a worked example",
+     "b": "Similar shapes have equal corresponding angles and sides in the same ratio. For triangles: AAA, or three sides in proportion, or two sides in proportion with the included angle equal (right triangles: hypotenuse and one side in proportion).\nWith linear scale factor k: lengths × k, areas × k², volumes × k³.\nWorked example: a 1 : 50 model room has floor area 80 cm². Real area = 80 × 50² = 200 000 cm² = 20 m²."
+    }
+   ],
+   "pitfalls": [
+    "Using the diameter as the radius. Halve it first.",
+    "Scaling area or volume by k instead of k² or k³.",
+    "Rounding part-way through. Keep π and stored values until the final line."
+   ],
+   "cards": [
+    [
+     "1 m³ in litres",
+     "1000 L"
+    ],
+    [
+     "Area of a trapezium",
+     "½(a + b) × h"
+    ],
+    [
+     "Arc length",
+     "πrθ/180"
+    ],
+    [
+     "Area of a sector",
+     "πr²θ/360"
+    ],
+    [
+     "Volume of a cone or pyramid",
+     "⅓ × base area × height"
+    ],
+    [
+     "Volume of a sphere",
+     "(4/3)πr³"
+    ],
+    [
+     "Surface area of a sphere",
+     "4πr²"
+    ],
+    [
+     "Area and volume scale factors",
+     "k² and k³"
+    ],
+    [
+     "Significant figures in 0.004560",
+     "4"
+    ],
+    [
+     "Space diagonal of a box",
+     "√(l² + w² + h²)"
+    ]
+   ],
+   "mcq": [
+    {
+     "q": "How many litres are in 2.5 m³?",
+     "options": [
+      "25",
+      "250",
+      "2500",
+      "25 000"
+     ],
+     "answer": 2,
+     "why": "1 m³ = 1000 L."
+    },
+    {
+     "q": "What is 47 382 rounded to 2 significant figures?",
+     "options": [
+      "47",
+      "47 000",
+      "47 400",
+      "48 000"
+     ],
+     "answer": 1,
+     "why": "Keep 4 and 7, then fill with zeros."
+    },
+    {
+     "q": "A shape of area 20 cm² is enlarged by linear scale factor 3. The new area is:",
+     "options": [
+      "60 cm²",
+      "540 cm²",
+      "29 cm²",
+      "180 cm²"
+     ],
+     "answer": 3,
+     "why": "20 × 3² = 180."
+    },
+    {
+     "q": "The exact area of a sector with radius 6 cm and angle 60° is:",
+     "options": [
+      "6π cm²",
+      "2π cm²",
+      "36π cm²",
+      "12π cm²"
+     ],
+     "answer": 0,
+     "why": "π × 36 × 60/360 = 6π."
+    }
+   ],
+   "written": [
+    {
+     "q": "A patio is a 12 m by 8 m rectangle with a semicircle attached outward along one 8 m side. Find, to 2 decimal places:\na) its area\nb) its perimeter.",
+     "marks": 4,
+     "tech": "active",
+     "hints": [
+      "The semicircle has radius 4 m.",
+      "The shared 8 m side is not part of the perimeter."
+     ],
+     "solution": "a) 96 + ½π × 4² [1] = 96 + 8π ≈ 121.13 m² [1]\nb) 12 + 12 + 8 + π × 4 [1] = 32 + 4π ≈ 44.57 m [1]"
+    },
+    {
+     "q": "A silo is a cylinder of radius 2.5 m and height 6 m with a cone of height 1.8 m on top.\na) Find the total volume to 1 decimal place.\nb) Find the area of metal needed for the curved side and conical roof (no floor), to 1 decimal place.",
+     "marks": 5,
+     "tech": "active",
+     "hints": [
+      "Add the cylinder and cone volumes.",
+      "The roof area needs the slant height, found with Pythagoras."
+     ],
+     "solution": "a) V = π × 2.5² × 6 + ⅓π × 2.5² × 1.8 [1] ≈ 129.6 m³ [1]\nb) s = √(2.5² + 1.8²) ≈ 3.081 m [1]; area = 2π × 2.5 × 6 + π × 2.5 × s [1] ≈ 118.4 m² [1]"
+    },
+    {
+     "q": "Two similar bottles have heights 20 cm and 30 cm. The smaller holds 600 mL and has a label of area 150 cm².\na) Find the capacity of the larger bottle.\nb) Find the area of its (similar) label.\nc) A third similar bottle holds 4.8 L. Find its height.",
+     "marks": 6,
+     "tech": "active",
+     "hints": [
+      "Find k = 30 ÷ 20 first.",
+      "For c), find the volume ratio, then take the cube root to get k."
+     ],
+     "solution": "a) k = 1.5 [1]; 600 × 1.5³ = 2025 mL [1]\nb) 150 × 1.5² = 337.5 cm² [1]\nc) Volume ratio = 4800 ÷ 600 = 8 [1]; k = ∛8 = 2 [1]; height = 40 cm [1]"
+    }
+   ]
+  },
+  {
+   "id": "gm-trig",
+   "unit": 2,
+   "area": "Space and measurement",
+   "title": "Pythagoras, trigonometry and navigation",
+   "overview": "Find unknown sides and angles in right-angled and non-right-angled triangles. Apply the methods to elevation, depression, true bearings and area problems.",
+   "notes": [
+    {
+     "h": "Right-angled triangles",
+     "b": "Pythagoras: c² = a² + b², where c is the hypotenuse.\nSOH CAH TOA: sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, tan θ = opposite/adjacent. To find an angle, use the inverse function. Keep the calculator in DEGREE mode.\nAngles of elevation (up) and depression (down) are measured from the horizontal."
+    },
+    {
+     "h": "Sine and cosine rules",
+     "b": "Label side a opposite angle A.\nSine rule: a/sin A = b/sin B = c/sin C. Use it with a matching side and angle pair.\nCosine rule: c² = a² + b² − 2ab cos C. Use it with two sides and the included angle, or three sides.\nAmbiguous case: given two sides and a non-included angle, sin B may give B and 180° − B. Check whether each leaves a positive third angle. Note sin(180° − θ) = sin θ and cos(180° − θ) = −cos θ."
+    },
+    {
+     "h": "Area and bearings",
+     "b": "Area = ½bh, or ½ab sin C, or Heron: √(s(s − a)(s − b)(s − c)) with s = (a + b + c)/2.\nTrue bearings are measured clockwise from north with three digits: east is 090°T. The reverse bearing differs by 180°. Draw a north line at every point and use parallel north lines to find angles inside the triangle."
+    },
+    {
+     "h": "Worked example",
+     "b": "A triangle has sides 7 m and 9 m with an included angle of 50°.\nThird side: c² = 49 + 81 − 2 × 7 × 9 × cos 50° ≈ 49.01, so c ≈ 7.00 m.\nArea = ½ × 7 × 9 × sin 50° ≈ 24.13 m².\nAlways sketch and label the triangle first, then choose the rule."
+    }
+   ],
+   "pitfalls": [
+    "Calculator left in radian mode. Test that sin 30° gives 0.5.",
+    "Missing the second (obtuse) solution in the ambiguous case.",
+    "Measuring bearings anticlockwise or from east. Always start at north and turn clockwise."
+   ],
+   "cards": [
+    [
+     "Pythagoras’ theorem",
+     "c² = a² + b² (c is the hypotenuse)"
+    ],
+    [
+     "sin, cos and tan",
+     "O/H, A/H, O/A"
+    ],
+    [
+     "Sine rule",
+     "a/sin A = b/sin B = c/sin C"
+    ],
+    [
+     "Cosine rule (side)",
+     "c² = a² + b² − 2ab cos C"
+    ],
+    [
+     "Cosine rule (angle)",
+     "cos C = (a² + b² − c²)/(2ab)"
+    ],
+    [
+     "Area using two sides and the included angle",
+     "½ab sin C"
+    ],
+    [
+     "Heron’s formula",
+     "√(s(s − a)(s − b)(s − c)), s = half the perimeter"
+    ],
+    [
+     "Angle of depression",
+     "Measured downwards from the horizontal."
+    ],
+    [
+     "True bearing",
+     "Clockwise from north, written with three digits."
+    ],
+    [
+     "Ambiguous case",
+     "Two sides and a non-included angle may give two possible triangles."
+    ]
+   ],
+   "mcq": [
+    {
+     "q": "A right triangle has hypotenuse 13 cm and one side 5 cm. The other side is:",
+     "options": [
+      "8 cm",
+      "√194 cm",
+      "12 cm",
+      "18 cm"
+     ],
+     "answer": 2,
+     "why": "√(169 − 25) = 12."
+    },
+    {
+     "q": "From a point 50 m from the base of a tree on level ground, the angle of elevation of the top is 35°. The height is about:",
+     "options": [
+      "35.0 m",
+      "28.7 m",
+      "41.0 m",
+      "71.4 m"
+     ],
+     "answer": 0,
+     "why": "50 × tan 35° ≈ 35.0."
+    },
+    {
+     "q": "The bearing of B from A is 070°T. The bearing of A from B is:",
+     "options": [
+      "110°T",
+      "290°T",
+      "160°T",
+      "250°T"
+     ],
+     "answer": 3,
+     "why": "Add 180°."
+    },
+    {
+     "q": "Two sides of 5 m and 8 m enclose an angle of 60°. The third side is:",
+     "options": [
+      "√89 m",
+      "7 m",
+      "13 m",
+      "√129 m"
+     ],
+     "answer": 1,
+     "why": "c² = 25 + 64 − 40 = 49."
+    }
+   ],
+   "written": [
+    {
+     "q": "A 6 m ladder leans against a vertical wall, making 68° with level ground. Find, to 2 decimal places:\na) how high up the wall it reaches\nb) how far its foot is from the wall.",
+     "marks": 3,
+     "tech": "active",
+     "hints": [
+      "The ladder is the hypotenuse.",
+      "Height is opposite the 68° angle; the ground distance is adjacent."
+     ],
+     "solution": "a) h = 6 sin 68° [1] ≈ 5.56 m [1]\nb) d = 6 cos 68° ≈ 2.25 m [1]"
+    },
+    {
+     "q": "A boat sails 12 km on a bearing of 040°T, then 18 km on a bearing of 100°T.\na) Find the distance from the start, to 2 decimal places.\nb) Find the bearing of the final position from the start, to the nearest degree.",
+     "marks": 5,
+     "tech": "active",
+     "hints": [
+      "The course turns 60°, so the angle inside the triangle at the turning point is 120°.",
+      "Use the cosine rule, then the sine rule for the angle at the start."
+     ],
+     "solution": "a) Included angle 120° [1]; d² = 12² + 18² − 2 × 12 × 18 × cos 120° = 684 [1], d ≈ 26.15 km [1]\nb) sin A = 18 sin 120° ÷ 26.15, A ≈ 36.6° [1]; bearing = 040° + 36.6° ≈ 077°T [1]"
+    },
+    {
+     "q": "In triangle ABC, angle A = 35°, a = 8 cm and b = 10 cm.\na) Find both possible values of angle B, to 1 decimal place.\nb) For each, find side c to 1 decimal place.\nc) Find the area of the larger triangle, to 1 decimal place.",
+     "marks": 7,
+     "tech": "active",
+     "hints": [
+      "Use the sine rule to find sin B, then remember the obtuse angle.",
+      "Find angle C = 180° − 35° − B for each case."
+     ],
+     "solution": "a) sin B = 10 sin 35° ÷ 8 ≈ 0.7170 [1]; B ≈ 45.8° [1] or 134.2° [1]\nb) C ≈ 99.2° or 10.8° [1]. c = 8 sin C ÷ sin 35° ≈ 13.8 cm [1] or 2.6 cm [1]\nc) Area = ½ × 8 × 10 × sin 99.2° ≈ 39.5 cm² [1]"
+    }
+   ]
+  }
+ ]
+}

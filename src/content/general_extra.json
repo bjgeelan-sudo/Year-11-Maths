@@ -1,0 +1,1281 @@
+{
+ "extra": {
+  "gm-data": {
+   "mcq": [
+    {
+     "q": "A stem plot (key: 2 | 3 = 23) shows:\n1 | 2 5 8\n2 | 0 3 3 7\n3 | 1 4\nThe median is:",
+     "options": [
+      "20",
+      "27",
+      "23",
+      "22"
+     ],
+     "answer": 2,
+     "why": "There are 9 values, so the median is the 5th: 23."
+    },
+    {
+     "q": "The mean of 6, 9, 11, 14 and x is 12. The value of x is:",
+     "options": [
+      "20",
+      "12",
+      "10",
+      "8"
+     ],
+     "answer": 0,
+     "why": "The total must be 5 × 12 = 60, so x = 60 − 40 = 20."
+    },
+    {
+     "q": "Packet masses are bell-shaped with mean 500 g and standard deviation 4 g. About what percentage of packets are between 492 g and 504 g?",
+     "options": [
+      "68%",
+      "81.5%",
+      "95%",
+      "83.85%"
+     ],
+     "answer": 1,
+     "why": "47.5% lies from 2s below to the mean, plus 34% from the mean to 1s above."
+    },
+    {
+     "q": "Which variable is continuous numerical?",
+     "options": [
+      "Postcode",
+      "Number of siblings",
+      "Eye colour",
+      "Time taken to run 100 m"
+     ],
+     "answer": 3,
+     "why": "Time is measured and can take any value in an interval."
+    }
+   ],
+   "written": [
+    {
+     "q": "A netball player’s goal assists in 11 games were:\n2, 0, 3, 1, 4, 2, 2, 5, 1, 3, 2\nFind the mode, the median and the mean (to 2 decimal places).",
+     "marks": 3,
+     "tech": "free",
+     "hints": [
+      "Sort the values first.",
+      "The median is the 6th of the 11 ordered values; the mean is total ÷ 11."
+     ],
+     "solution": "Ordered: 0, 1, 1, 2, 2, 2, 2, 3, 3, 4, 5.\nMode = 2 [1]\nMedian = 6th value = 2 [1]\nMean = 25 ÷ 11 ≈ 2.27 [1]"
+    },
+    {
+     "q": "Two filling machines are set to 500 mL. Samples (mL):\nMachine A: 498, 501, 499, 502, 500, 500\nMachine B: 495, 505, 500, 492, 508, 500\na) Find the mean of each sample.\nb) Find each sample standard deviation to 2 decimal places.\nc) Which machine would you keep? Explain.",
+     "marks": 5,
+     "tech": "active",
+     "hints": [
+      "Enter each sample as a list and use one-variable statistics.",
+      "Use the sample value sₓ (divides by n − 1). A smaller spread means more consistent filling."
+     ],
+     "solution": "a) Both means are 500 mL [1]\nb) s_{A} ≈ 1.41 mL [1], s_{B} ≈ 5.97 mL [1]\nc) Keep Machine A [1]: both average the target, but A’s volumes vary much less, so it is more consistent [1]"
+    },
+    {
+     "q": "Ten ages in a club are 21, 24, 25, 27, 28, 30, 31, 33, 35 and x, where x ≥ 35.\na) Find Q₁, the median and Q₃.\nb) Find the smallest whole number x that would be a possible outlier.\nc) If x changes from that value to 20 years more, what happens to the median and to the mean?",
+     "marks": 5,
+     "tech": "free",
+     "hints": [
+      "With x as the largest value, the quartiles do not depend on how big x is.",
+      "The value must be strictly greater than Q₃ + 1.5 × IQR."
+     ],
+     "solution": "a) Median = (28 + 30) ÷ 2 = 29 [1]; Q₁ = 25 and Q₃ = 33 [1]\nb) Upper fence = 33 + 1.5 × 8 = 45 [1], so the smallest whole number is x = 46 [1]\nc) The median stays 29 but the mean rises by 20 ÷ 10 = 2 years [1]"
+    }
+   ]
+  },
+  "gm-sequences": {
+   "mcq": [
+    {
+     "q": "t₀ = 100 and t_{n+1} = 0.8 t_{n}. The value of t₃ is:",
+     "options": [
+      "51.2",
+      "64",
+      "40.96",
+      "76"
+     ],
+     "answer": 0,
+     "why": "100 × 0.8³ = 51.2."
+    },
+    {
+     "q": "Which explicit rule gives 5, 15, 45, … starting at n = 0?",
+     "options": [
+      "t_{n} = 3 × 5^{n}",
+      "t_{n} = 5 + 10n",
+      "t_{n} = 5 × 3^{n}",
+      "t_{n} = 15^{n}"
+     ],
+     "answer": 2,
+     "why": "Start at 5 and multiply by 3 each step."
+    },
+    {
+     "q": "t₀ = 4 and t_{n+1} = 2t_{n} − 1. The value of t₄ is:",
+     "options": [
+      "25",
+      "63",
+      "97",
+      "49"
+     ],
+     "answer": 3,
+     "why": "The terms are 4, 7, 13, 25, 49."
+    },
+    {
+     "q": "In an arithmetic sequence t₃ = 17 and t₇ = 41. The value of t₁₀ is:",
+     "options": [
+      "65",
+      "59",
+      "53",
+      "60"
+     ],
+     "answer": 1,
+     "why": "d = 24 ÷ 4 = 6 and t₁₀ = t₇ + 3 × 6 = 59."
+    }
+   ],
+   "written": [
+    {
+     "q": "A sequence begins 96, 48, 24, 12, … with t₀ = 96.\na) Is it arithmetic or geometric? Give a reason.\nb) Write the explicit rule and find t₇.",
+     "marks": 3,
+     "tech": "free",
+     "hints": [
+      "Compare differences, then ratios.",
+      "Use t_{n} = a × R^{n}."
+     ],
+     "solution": "a) Geometric: each term is 0.5 times the one before [1]\nb) t_{n} = 96 × 0.5^{n} [1]; t₇ = 96 ÷ 128 = 0.75 [1]"
+    },
+    {
+     "q": "A hall has 20 rows. The front row has 18 seats and each row behind has 3 more.\na) Write a rule for t_{n}, the seats in the row n places behind the front row.\nb) How many seats are in the back row?\nc) Which row is the first with at least 50 seats?\nd) Find the total number of seats.",
+     "marks": 5,
+     "tech": "active",
+     "hints": [
+      "The front row is n = 0, so the back row is n = 19.",
+      "For d), list the 20 values on your calculator and add them."
+     ],
+     "solution": "a) t_{n} = 18 + 3n [1]\nb) t₁₉ = 18 + 57 = 75 seats [1]\nc) 18 + 3n ≥ 50 gives n ≥ 10.67, so n = 11 [1], which is the 12th row [1]\nd) Sum of 18, 21, …, 75 = 930 seats [1]"
+    },
+    {
+     "q": "A geometric sequence with a positive common ratio has t₂ = 45 and t₅ = 1215.\na) Find the common ratio R.\nb) Find t₀ and write the explicit rule.\nc) Find the first value of n for which t_{n} exceeds 100 000.",
+     "marks": 5,
+     "tech": "active",
+     "hints": [
+      "Three steps take you from t₂ to t₅.",
+      "R³ = 1215 ÷ 45. For c), make a table of the rule."
+     ],
+     "solution": "a) R³ = 1215 ÷ 45 = 27 [1], so R = 3 [1]\nb) t₀ = 45 ÷ 3² = 5 [1], so t_{n} = 5 × 3^{n} [1]\nc) t₉ = 98 415 and t₁₀ = 295 245, so n = 10 [1]"
+    }
+   ]
+  },
+  "gm-finance": {
+   "mcq": [
+    {
+     "q": "A price of $275 includes GST. The price before GST was:",
+     "options": [
+      "$250.00",
+      "$247.50",
+      "$302.50",
+      "$25.00"
+     ],
+     "answer": 0,
+     "why": "275 ÷ 1.1 = 250."
+    },
+    {
+     "q": "A $1200 printer depreciates by 2 cents per page. Its value after 15 000 pages is:",
+     "options": [
+      "$300",
+      "$1170",
+      "$900",
+      "$840"
+     ],
+     "answer": 2,
+     "why": "1200 − 0.02 × 15 000 = 900."
+    },
+    {
+     "q": "With inflation of 4% p.a., an item costing $50 now would cost in 2 years:",
+     "options": [
+      "$54.00",
+      "$52.00",
+      "$46.08",
+      "$54.08"
+     ],
+     "answer": 3,
+     "why": "50 × 1.04² = 54.08."
+    },
+    {
+     "q": "A price rises by 25%. What percentage decrease returns it to the original price?",
+     "options": [
+      "25%",
+      "20%",
+      "75%",
+      "30%"
+     ],
+     "answer": 1,
+     "why": "1 ÷ 1.25 = 0.8, a 20% decrease."
+    }
+   ],
+   "written": [
+    {
+     "q": "$3500 is invested at 4.2% p.a. simple interest.\na) Write a recurrence relation for V_{n}, the value after n years.\nb) Find the value after 3 years.",
+     "marks": 3,
+     "tech": "active",
+     "hints": [
+      "The interest added each year is the same.",
+      "d = 4.2% of $3500."
+     ],
+     "solution": "a) V₀ = 3500, V_{n+1} = V_{n} + 147 [2: one for the starting value, one for the rule]\nb) V₃ = 3500 + 3 × 147 = $3941 [1]"
+    },
+    {
+     "q": "A $960 television can be bought:\n• by buy now pay later: 4 equal fortnightly instalments plus an $8 account fee; Jo expects to pay one instalment late, with a $10 late fee\n• by credit card: paying it off after one month of interest at 19.9% p.a.\na) Find each instalment.\nb) Find the total cost of each option.\nc) Which is cheaper, and by how much?",
+     "marks": 4,
+     "tech": "active",
+     "hints": [
+      "Add the fees to the $960 for buy now pay later.",
+      "One month of interest is 960 × 0.199 ÷ 12."
+     ],
+     "solution": "a) 960 ÷ 4 = $240 [1]\nb) Buy now pay later: 960 + 8 + 10 = $978 [1]; card: 960 + 960 × 0.199 ÷ 12 ≈ $975.92 [1]\nc) The credit card, by $2.08 [1]"
+    },
+    {
+     "q": "A $45 000 machine makes 30 000 items a year. Its value can be depreciated by:\n• unit cost: 18 cents per item, or\n• reducing balance: 15% p.a.\na) Write a rule for the value after n years under each method.\nb) Find both values after 3 years.\nc) After how many whole years is the reducing balance value first higher?",
+     "marks": 6,
+     "tech": "active",
+     "hints": [
+      "Find the dollar loss per year for the unit cost method.",
+      "Make a table of both rules and look for where they cross."
+     ],
+     "solution": "a) Loss per year = 0.18 × 30 000 = $5400, so U_{n} = 45 000 − 5400n [1]; B_{n} = 45 000 × 0.85^{n} [1]\nb) U₃ = $28 800 [1]; B₃ ≈ $27 635.63 [1]\nc) At n = 4: B₄ ≈ $23 490.28 and U₄ = $23 400 [1], so reducing balance is first higher after 4 years [1]"
+    }
+   ]
+  },
+  "gm-linear": {
+   "mcq": [
+    {
+     "q": "The gradient of the line y = 7 − 2x is:",
+     "options": [
+      "−2",
+      "7",
+      "2",
+      "−7"
+     ],
+     "answer": 0,
+     "why": "The gradient is the coefficient of x."
+    },
+    {
+     "q": "A line has y-intercept −3 and gradient 4. Which point lies on it?",
+     "options": [
+      "(2, 11)",
+      "(2, 5)",
+      "(1, 7)",
+      "(−3, 4)"
+     ],
+     "answer": 1,
+     "why": "y = −3 + 4 × 2 = 5."
+    },
+    {
+     "q": "A 500 L tank drains at 12 L per minute. In V = 500 − 12t, a sensible domain (to 1 decimal place) is:",
+     "options": [
+      "0 ≤ t ≤ 500",
+      "0 ≤ t ≤ 12",
+      "0 ≤ t ≤ 41.7",
+      "t ≥ 0 with no upper limit"
+     ],
+     "answer": 2,
+     "why": "The tank is empty when t = 500 ÷ 12 ≈ 41.7."
+    },
+    {
+     "q": "The solution of 2x + y = 11 and 3x − 2y = 6 is:",
+     "options": [
+      "x = 3, y = 5",
+      "x = 2, y = 7",
+      "x = 5, y = 1",
+      "x = 4, y = 3"
+     ],
+     "answer": 3,
+     "why": "(4, 3) satisfies both equations."
+    }
+   ],
+   "written": [
+    {
+     "q": "For the line 5x + 2y = 20:\na) find the x- and y-intercepts\nb) find the gradient.",
+     "marks": 3,
+     "tech": "free",
+     "hints": [
+      "Set each variable to zero in turn.",
+      "Gradient = change in y ÷ change in x between the two intercepts."
+     ],
+     "solution": "a) x-intercept: 5x = 20, so (4, 0) [1]; y-intercept: 2y = 20, so (0, 10) [1]\nb) Gradient = (0 − 10) ÷ (4 − 0) = −2.5 [1]"
+    },
+    {
+     "q": "Gym P charges a $60 joining fee plus $14 per visit. Gym Q charges $18.50 per visit with no joining fee.\na) Write a cost rule for each gym for v visits.\nb) For what number of visits is Gym P cheaper?",
+     "marks": 4,
+     "tech": "active",
+     "hints": [
+      "Find where the two costs are equal.",
+      "v must be a whole number, so round the right way."
+     ],
+     "solution": "a) P = 60 + 14v [1]; Q = 18.50v [1]\nb) 60 + 14v = 18.5v gives v = 13.33… [1], so Gym P is cheaper for 14 or more visits [1]"
+    },
+    {
+     "q": "A water bill is a $35 service fee plus:\n• $2.50 per kL for the first 40 kL\n• $3.20 per kL for use over 40 kL up to 80 kL\n• $4.10 per kL for use over 80 kL\na) Find the bill for 65 kL.\nb) Write a rule for the bill C for 40 < w ≤ 80 in the form C = a + bw.\nc) A bill is $400. Find the water used, to 1 decimal place.",
+     "marks": 6,
+     "tech": "active",
+     "hints": [
+      "Charge each block at its own rate.",
+      "Work out the bill at exactly 80 kL to see which block $400 is in."
+     ],
+     "solution": "a) 35 + 40 × 2.50 + 25 × 3.20 [1] = $215 [1]\nb) C = 135 + 3.2(w − 40) [1] = 7 + 3.2w [1]\nc) At 80 kL the bill is $263, so 4.10(w − 80) = 137 [1]; w ≈ 113.4 kL [1]"
+    }
+   ]
+  },
+  "gm-matrices": {
+   "mcq": [
+    {
+     "q": "A = [[1,2],[0,3]] and B = [[4,1],[2,5]]. 3A − B equals:",
+     "options": [
+      "[[−3,1],[−2,−2]]",
+      "[[−1,5],[−2,4]]",
+      "[[7,7],[2,14]]",
+      "[[1,−5],[2,−4]]"
+     ],
+     "answer": 1,
+     "why": "Multiply A by 3, then subtract B element by element."
+    },
+    {
+     "q": "For A = [[7,3,9],[2,8,4]], the element in row 2, column 1 is:",
+     "options": [
+      "2",
+      "3",
+      "8",
+      "7"
+     ],
+     "answer": 0,
+     "why": "Row first, then column."
+    },
+    {
+     "q": "The inverse of [[2,1],[5,3]] is:",
+     "options": [
+      "[[3,1],[5,2]]",
+      "[[2,−1],[−5,3]]",
+      "[[−3,1],[5,−2]]",
+      "[[3,−1],[−5,2]]"
+     ],
+     "answer": 3,
+     "why": "The determinant is 1: swap 2 and 3 and change the signs of 1 and 5."
+    },
+    {
+     "q": "T = [[0.7,0.4],[0.3,0.6]] and S₀ = [[100],[200]]. S₁ equals:",
+     "options": [
+      "[[130],[170]]",
+      "[[110],[190]]",
+      "[[150],[150]]",
+      "[[180],[120]]"
+     ],
+     "answer": 2,
+     "why": "0.7×100 + 0.4×200 = 150 and 0.3×100 + 0.6×200 = 150."
+    }
+   ],
+   "written": [
+    {
+     "q": "A = [[1,3],[2,0]] and I is the 2 × 2 identity matrix.\na) Find A².\nb) Find 2I − A.",
+     "marks": 4,
+     "tech": "free",
+     "hints": [
+      "A² means A × A, not squaring each element.",
+      "2I is [[2,0],[0,2]]."
+     ],
+     "solution": "a) A² = [[7,3],[2,6]] [2: one for each correct row]\nb) 2I = [[2,0],[0,2]] [1], so 2I − A = [[1,−3],[−2,2]] [1]"
+    },
+    {
+     "q": "Two-way radio links exist between A and B, A and C, B and C, and C and D only.\na) Write the communication matrix M in the order A, B, C, D.\nb) Find M².\nc) How can D send a message to A?\nd) Explain the meaning of the 3 in row C, column C of M².",
+     "marks": 4,
+     "tech": "active",
+     "hints": [
+      "Put 1 where two people have a direct link and 0 elsewhere.",
+      "M² counts routes using exactly two links."
+     ],
+     "solution": "a) M = [[0,1,1,0],[1,0,1,0],[1,1,0,1],[0,0,1,0]] [1]\nb) M² = [[2,1,1,1],[1,2,1,1],[1,1,3,0],[1,1,0,1]] [1]\nc) Through C: D → C → A (one two-step route) [1]\nd) C has three two-step routes back to itself, one through each of A, B and D [1]"
+    },
+    {
+     "q": "Each week, 85% of Store A’s customers return to A and the rest switch to Store B. A fraction p of B’s customers switch to A. There are 2000 customers in total, and in the long run 60% of them shop at A.\na) Find p.\nb) Write the transition matrix T (order A, B).\nc) If both stores start with 1000 customers, how many does A have after 2 weeks?\nd) How many does A have in the long run?",
+     "marks": 6,
+     "tech": "active",
+     "hints": [
+      "In the steady state, the number leaving A equals the number arriving at A.",
+      "Solve 0.15 × (share at A) = p × (share at B)."
+     ],
+     "solution": "a) 0.15 × 0.6 = p × 0.4 [1], so p = 0.225 [1]\nb) T = [[0.85,0.225],[0.15,0.775]] [1]\nc) S₁ = [[1075],[925]] [1]; S₂ = [[1121.875],[878.125]], so about 1122 customers [1]\nd) 60% of 2000 = 1200 customers [1]"
+    }
+   ]
+  },
+  "gm-bivariate": {
+   "mcq": [
+    {
+     "q": "A line of good fit for battery health y (%) against phone age x (years) is y = 101 − 7x. The slope means that battery health:",
+     "options": [
+      "falls by about 7 percentage points for each extra year",
+      "falls by about 101 points for each extra year",
+      "is 7% when the phone is new",
+      "rises by about 7 points for each extra year"
+     ],
+     "answer": 0,
+     "why": "The slope is the predicted change in y per 1 unit of x."
+    },
+    {
+     "q": "A line of good fit passes through (10, 32) and (25, 77). Its slope is:",
+     "options": [
+      "0.33",
+      "45",
+      "3.08",
+      "3"
+     ],
+     "answer": 3,
+     "why": "(77 − 32) ÷ (25 − 10) = 3."
+    },
+    {
+     "q": "Towns with more fire trucks tend to have more cafés. The most likely explanation is that:",
+     "options": [
+      "fire trucks cause cafés to open",
+      "cafés cause fires",
+      "both are related to town population",
+      "there can be no association"
+     ],
+     "answer": 2,
+     "why": "A third variable, population, drives both."
+    },
+    {
+     "q": "A line of good fit is y = 5 + 1.8x. The data point (20, 38) is:",
+     "options": [
+      "3 units above the line",
+      "3 units below the line",
+      "on the line",
+      "18 units above the line"
+     ],
+     "answer": 1,
+     "why": "Predicted y = 41 and 38 − 41 = −3."
+    }
+   ],
+   "written": [
+    {
+     "q": "The price P dollars of a used car model is modelled by P = 32 000 − 2500A, where A is its age in years (1 ≤ A ≤ 8).\na) Name the explanatory variable.\nb) Interpret the slope.\nc) Interpret the intercept and comment on its reliability.",
+     "marks": 3,
+     "tech": "free",
+     "hints": [
+      "Which variable is used to predict the other?",
+      "Is A = 0 inside the stated range?"
+     ],
+     "solution": "a) Age of the car [1]\nb) On average, the price falls by $2500 for each extra year of age [1]\nc) It predicts $32 000 for a new car, but A = 0 is outside the data, so it is an extrapolation [1]"
+    },
+    {
+     "q": "A line of good fit for a phone’s battery charge C (%) against hours of use t passes through (2, 84) and (10, 36). Data were collected for 1 ≤ t ≤ 11.\na) Find the equation of the line.\nb) Predict the charge after 7 hours and state whether this is interpolation or extrapolation.\nc) When does the model predict a flat battery? Comment on this prediction.",
+     "marks": 5,
+     "tech": "active",
+     "hints": [
+      "Find the slope from the two points.",
+      "A flat battery means C = 0."
+     ],
+     "solution": "a) b = (36 − 84) ÷ 8 = −6 [1]; a = 84 + 12 = 96, so C = 96 − 6t [1]\nb) C = 54%, which is interpolation [1]\nc) 0 = 96 − 6t gives t = 16 hours [1]; it is extrapolation beyond 11 hours, so it may not be reliable [1]"
+    },
+    {
+     "q": "Height h and arm span s (both cm) for six students, as (h, s):\n(150, 148), (155, 156), (160, 159), (165, 167), (170, 168), (175, 177)\nTwo lines are suggested: Line P: s = h and Line Q: s = 1.1h − 16.\na) For each line, add the vertical distances from the six points to the line.\nb) Which line fits better on this measure?\nc) Use that line to predict the arm span of a 180 cm student and comment.",
+     "marks": 6,
+     "tech": "active",
+     "hints": [
+      "The vertical distance is |actual s − predicted s|.",
+      "Work through all six points in a table for each line."
+     ],
+     "solution": "a) Line P distances 2, 1, 1, 2, 2, 2: total 10 cm [2: one for distances, one for the total]\nLine Q distances 1, 1.5, 1, 1.5, 3, 0.5: total 8.5 cm [2: one for distances, one for the total]\nb) Line Q, as its total is smaller [1]\nc) s = 1.1 × 180 − 16 = 182 cm; this is a slight extrapolation, so treat it with caution [1]"
+    }
+   ]
+  },
+  "gm-networks": {
+   "mcq": [
+    {
+     "q": "A connected planar graph has 10 vertices and 7 faces. The number of edges is:",
+     "options": [
+      "15",
+      "17",
+      "19",
+      "5"
+     ],
+     "answer": 0,
+     "why": "10 − e + 7 = 2, so e = 15."
+    },
+    {
+     "q": "A simple graph has 5 vertices and every pair of vertices is joined by exactly one edge. The number of edges is:",
+     "options": [
+      "20",
+      "5",
+      "25",
+      "10"
+     ],
+     "answer": 3,
+     "why": "5 × 4 ÷ 2 = 10."
+    },
+    {
+     "q": "Which list could NOT be the vertex degrees of a graph?",
+     "options": [
+      "2, 2, 2, 2",
+      "1, 1, 2, 2",
+      "1, 2, 3, 3",
+      "3, 3, 3, 3"
+     ],
+     "answer": 2,
+     "why": "Its sum is 9, but the sum of degrees must be even."
+    },
+    {
+     "q": "A graph has adjacency matrix [[0,2,1],[2,0,0],[1,0,1]] (a diagonal 1 is a loop). How many edges does it have?",
+     "options": [
+      "7",
+      "4",
+      "3",
+      "5"
+     ],
+     "answer": 1,
+     "why": "Two edges between the first pair, one between the first and third, and one loop."
+    }
+   ],
+   "written": [
+    {
+     "q": "A graph has edges PQ, PR, QR, RS and ST.\na) State the degree of each of P, Q, R, S and T.\nb) Name all the bridges.",
+     "marks": 3,
+     "tech": "free",
+     "hints": [
+      "Count how many edges meet each vertex.",
+      "A bridge is not part of any cycle."
+     ],
+     "solution": "a) P 2, Q 2, R 3, S 2, T 1 [1]\nb) RS [1] and ST [1]"
+    },
+    {
+     "q": "Possible cable routes between five buildings (lengths in m):\nAB 7, AC 9, AD 12, BC 6, BE 14, CD 5, CE 8, DE 10\na) Use a greedy algorithm to find a minimum spanning tree.\nb) Cable costs $45 per metre. Find the minimum cost.",
+     "marks": 4,
+     "tech": "active",
+     "hints": [
+      "A spanning tree of 5 vertices has 4 edges.",
+      "Add the shortest edges first, skipping any that close a cycle."
+     ],
+     "solution": "a) Choose CD 5, BC 6 [1], then AB 7 and CE 8 [1]; total 26 m [1]\nb) 26 × 45 = $1170 [1]"
+    },
+    {
+     "q": "Roads (km): SA 5, SB 8, AB 2, AC 9, BC 4, BD 10, CD 3, CT 8, DT 4\na) Find the shortest path from S to T and its length.\nb) Road BC closes. How much longer is the shortest trip?\nc) With all roads open, a street sweeper must start and finish at S and drive along every road. Find the shortest total distance.",
+     "marks": 6,
+     "tech": "active",
+     "hints": [
+      "Record the shortest distance to each vertex in turn.",
+      "For c), find the odd-degree vertices. Some roads between them must be driven twice."
+     ],
+     "solution": "a) S–A–B–C–D–T [1], 18 km [1]\nb) New shortest length is 21 km, for example S–A–B–D–T [1], which is 3 km longer [1]\nc) A and D are the only odd vertices, so repeat the shortest A–D path, A–B–C–D = 9 km [1]. Total = 53 + 9 = 62 km [1]"
+    }
+   ]
+  },
+  "gm-variation": {
+   "mcq": [
+    {
+     "q": "y varies directly with x. When x = 3, y = 12, and when x = 5, y = 20. The constant of variation is:",
+     "options": [
+      "0.25",
+      "8",
+      "4",
+      "36"
+     ],
+     "answer": 2,
+     "why": "k = y ÷ x = 4."
+    },
+    {
+     "q": "A trip takes 3 hours at 80 km/h. At 100 km/h it takes:",
+     "options": [
+      "3.75 h",
+      "2.4 h",
+      "2.5 h",
+      "2.8 h"
+     ],
+     "answer": 1,
+     "why": "Distance is 240 km, so time = 240 ÷ 100."
+    },
+    {
+     "q": "log_{10}(0.001) equals:",
+     "options": [
+      "−3",
+      "3",
+      "−2",
+      "0.001"
+     ],
+     "answer": 0,
+     "why": "0.001 = 10^{−3}."
+    },
+    {
+     "q": "A plot of y against x² is a straight line with gradient 5 and vertical intercept 2. When x = 4, y equals:",
+     "options": [
+      "22",
+      "402",
+      "78",
+      "82"
+     ],
+     "answer": 3,
+     "why": "y = 5x² + 2 = 82."
+    }
+   ],
+   "written": [
+    {
+     "q": "The cost of paint varies directly with the area covered. It costs $84 to paint 36 m².\na) Find the rule linking cost C and area A.\nb) Find the cost for 60 m².\nc) What area can be painted for $210?",
+     "marks": 3,
+     "tech": "active",
+     "hints": [
+      "C = kA.",
+      "k is the cost per square metre."
+     ],
+     "solution": "a) k = 84 ÷ 36 = 7/3, so C = 7A/3 [1]\nb) C = 7 × 60 ÷ 3 = $140 [1]\nc) A = 210 × 3 ÷ 7 = 90 m² [1]"
+    },
+    {
+     "q": "Data:\nx: 2, 4, 5, 10, 20\ny: 30, 15, 12, 6, 3\na) Show that this is inverse variation and write the rule.\nb) Predict y when x = 8.\nc) Which plot of this data would be a straight line, and what is its gradient?",
+     "marks": 4,
+     "tech": "free",
+     "hints": [
+      "Multiply each x by its y.",
+      "y = k × (1/x)."
+     ],
+     "solution": "a) xy = 60 for every pair [1], so y = 60/x [1]\nb) y = 60 ÷ 8 = 7.5 [1]\nc) y against 1/x, with gradient 60 [1]"
+    },
+    {
+     "q": "a) Earthquake magnitude is on a base 10 log scale of wave amplitude. How many times larger is the amplitude of a magnitude 6.8 quake than a magnitude 5.3 quake? Give 1 decimal place.\nb) A relation y = kx² + c, with x ≥ 0, passes through (2, 11) and (6, 75). Find k and c, then find x when y = 165.",
+     "marks": 6,
+     "tech": "active",
+     "hints": [
+      "The amplitude ratio is 10 to the power of the difference in magnitudes.",
+      "For b), use X = x²: the points become (4, 11) and (36, 75)."
+     ],
+     "solution": "a) Difference = 1.5 units [1]; ratio = 10^{1.5} ≈ 31.6 [1]\nb) k = (75 − 11) ÷ (36 − 4) = 2 [1]; c = 11 − 2 × 4 = 3 [1]; 165 = 2x² + 3 gives x² = 81 [1], so x = 9 [1]"
+    }
+   ]
+  },
+  "gm-measurement": {
+   "mcq": [
+    {
+     "q": "4.5 m² is equal to:",
+     "options": [
+      "450 cm²",
+      "4500 cm²",
+      "45 000 cm²",
+      "450 000 cm²"
+     ],
+     "answer": 2,
+     "why": "1 m² = 10 000 cm²."
+    },
+    {
+     "q": "0.000372 in scientific notation is:",
+     "options": [
+      "3.72 × 10^{−3}",
+      "37.2 × 10^{−5}",
+      "3.72 × 10^{4}",
+      "3.72 × 10^{−4}"
+     ],
+     "answer": 3,
+     "why": "Move the decimal point 4 places; the leading number must be from 1 to less than 10."
+    },
+    {
+     "q": "Two similar solids have surface areas in the ratio 25 : 49. Their volumes are in the ratio:",
+     "options": [
+      "125 : 343",
+      "25 : 49",
+      "5 : 7",
+      "625 : 2401"
+     ],
+     "answer": 0,
+     "why": "The linear ratio is 5 : 7, so the volume ratio is 5³ : 7³."
+    },
+    {
+     "q": "The exact volume of a cylinder with radius 3 cm and height 10 cm is:",
+     "options": [
+      "30π cm³",
+      "90π cm³",
+      "60π cm³",
+      "300π cm³"
+     ],
+     "answer": 1,
+     "why": "V = π × 3² × 10."
+    }
+   ],
+   "written": [
+    {
+     "q": "At the same time of day, a 1.8 m person casts a 2.4 m shadow and a tree casts a 16 m shadow on level ground.\na) Explain why the two triangles formed are similar.\nb) Find the height of the tree.",
+     "marks": 3,
+     "tech": "free",
+     "hints": [
+      "Think about the angles the sun’s rays make with the ground.",
+      "Height ÷ shadow is the same for both."
+     ],
+     "solution": "a) Both have a right angle and the same angle of elevation of the sun, so they are similar (AAA) [1]\nb) h ÷ 16 = 1.8 ÷ 2.4 [1], so h = 12 m [1]"
+    },
+    {
+     "q": "A pool is 10 m long and 4 m wide. Its floor slopes evenly along the length so the depth goes from 1.0 m to 2.2 m.\na) Find its volume.\nb) Find its capacity in litres.\nc) How long does it take to fill at 80 L per minute? Answer in hours and minutes.",
+     "marks": 4,
+     "tech": "active",
+     "hints": [
+      "The side of the pool is a trapezium.",
+      "Volume = area of the trapezium × width."
+     ],
+     "solution": "a) V = ½ × (1.0 + 2.2) × 10 × 4 [1] = 64 m³ [1]\nb) 64 000 L [1]\nc) 64 000 ÷ 80 = 800 min = 13 h 20 min [1]"
+    },
+    {
+     "q": "A capsule is a cylinder 12 mm long and 6 mm in diameter with a hemisphere on each end.\na) Find its volume to 1 decimal place.\nb) Find its surface area to 1 decimal place.\nc) A similar capsule has all lengths 1.5 times as large. Find its volume to the nearest mm³.",
+     "marks": 6,
+     "tech": "active",
+     "hints": [
+      "Two hemispheres make one sphere of radius 3 mm.",
+      "The flat circular faces are inside the capsule, so they are not part of the surface."
+     ],
+     "solution": "a) V = π × 3² × 12 + (4/3)π × 3³ [1] = 144π ≈ 452.4 mm³ [1]\nb) A = 2π × 3 × 12 + 4π × 3² [1] = 108π ≈ 339.3 mm² [1]\nc) 144π × 1.5³ [1] ≈ 1527 mm³ [1]"
+    }
+   ]
+  },
+  "gm-trig": {
+   "mcq": [
+    {
+     "q": "In a right-angled triangle with hypotenuse 14 cm, the side opposite a 30° angle is:",
+     "options": [
+      "12.1 cm",
+      "7 cm",
+      "8.1 cm",
+      "28 cm"
+     ],
+     "answer": 1,
+     "why": "14 × sin 30° = 7."
+    },
+    {
+     "q": "In a right-angled triangle, the side opposite θ is 7 and the adjacent side is 10. θ is closest to:",
+     "options": [
+      "44.4°",
+      "55.0°",
+      "0.6°",
+      "35.0°"
+     ],
+     "answer": 3,
+     "why": "θ = tan^{−1}(0.7) ≈ 35.0°."
+    },
+    {
+     "q": "All three sides of a non-right-angled triangle are known. To find an angle first, use:",
+     "options": [
+      "the cosine rule",
+      "the sine rule",
+      "Pythagoras’ theorem",
+      "SOH CAH TOA"
+     ],
+     "answer": 0,
+     "why": "The sine rule needs a known angle."
+    },
+    {
+     "q": "Two sides of 6 cm and 10 cm include an angle of 150°. The area of the triangle is:",
+     "options": [
+      "30 cm²",
+      "26 cm²",
+      "15 cm²",
+      "52 cm²"
+     ],
+     "answer": 2,
+     "why": "½ × 6 × 10 × sin 150° = 15."
+    }
+   ],
+   "written": [
+    {
+     "q": "From the top of a 45 m cliff, the angle of depression of a kayak is 28°.\nFind the horizontal distance of the kayak from the base of the cliff, to 2 decimal places.",
+     "marks": 3,
+     "tech": "active",
+     "hints": [
+      "Draw the horizontal line at the top of the cliff.",
+      "The angle at the kayak is also 28°."
+     ],
+     "solution": "The angle of elevation from the kayak is 28° (alternate angles) [1].\ntan 28° = 45 ÷ d [1]\nd = 45 ÷ tan 28° ≈ 84.63 m [1]"
+    },
+    {
+     "q": "A triangular park has sides 40 m, 55 m and 70 m.\na) Find its largest angle to 1 decimal place.\nb) Find its area to the nearest square metre.",
+     "marks": 4,
+     "tech": "active",
+     "hints": [
+      "The largest angle is opposite the longest side.",
+      "Use ½ab sin C with the angle you found (or Heron’s formula)."
+     ],
+     "solution": "a) cos C = (40² + 55² − 70²) ÷ (2 × 40 × 55) = −0.0625 [1]; C ≈ 93.6° [1]\nb) Area = ½ × 40 × 55 × sin 93.6° [1] ≈ 1098 m² [1]"
+    },
+    {
+     "q": "The angle of elevation of the top of a tower is 30° from point A. After walking 50 m directly towards the tower on level ground to point B, the angle is 48°.\nFind the height of the tower to 1 decimal place.",
+     "marks": 5,
+     "tech": "active",
+     "hints": [
+      "The angle inside triangle ABT at B is 180° − 48°.",
+      "Use the sine rule to find BT, then right-angled trigonometry."
+     ],
+     "solution": "Angle ABT = 132°, so angle ATB = 180° − 30° − 132° = 18° [1].\nSine rule: BT ÷ sin 30° = 50 ÷ sin 18° [1], so BT ≈ 80.90 m [1].\nHeight = BT × sin 48° [1] ≈ 60.1 m [1]"
+    }
+   ]
+  }
+ },
+ "paper": {
+  "title": "General Mathematics Units 1 & 2: full practice paper",
+  "mcq": [
+   {
+    "topic": "gm-data",
+    "q": "The number of pets in each household in a street is recorded. This variable is:",
+    "options": [
+     "numerical and discrete",
+     "numerical and continuous",
+     "categorical and nominal",
+     "categorical and ordinal"
+    ],
+    "answer": 0,
+    "why": "Pets are counted."
+   },
+   {
+    "topic": "gm-data",
+    "q": "A boxplot has minimum 12, Q₁ 20, median 26, Q₃ 30 and maximum 44. About what percentage of values are greater than 20?",
+    "options": [
+     "75%",
+     "25%",
+     "50%",
+     "80%"
+    ],
+    "answer": 0,
+    "why": "About 25% lie below Q₁."
+   },
+   {
+    "topic": "gm-data",
+    "q": "Scores of 2000 people are bell-shaped with mean 60 and standard deviation 5. About how many score more than 70?",
+    "options": [
+     "50",
+     "100",
+     "320",
+     "25"
+    ],
+    "answer": 0,
+    "why": "70 is 2 standard deviations above the mean, so 2.5% of 2000."
+   },
+   {
+    "topic": "gm-sequences",
+    "q": "For the sequence 8, 13, 18, …, where t₀ = 8, the value of t₉ is:",
+    "options": [
+     "48",
+     "58",
+     "53",
+     "45"
+    ],
+    "answer": 2,
+    "why": "8 + 9 × 5 = 53."
+   },
+   {
+    "topic": "gm-sequences",
+    "q": "t₀ = 640 and t_{n+1} = 0.5 t_{n}. The first value of n for which t_{n} is less than 10 is:",
+    "options": [
+     "6",
+     "8",
+     "5",
+     "7"
+    ],
+    "answer": 3,
+    "why": "t₆ = 10 exactly, so the first term below 10 is t₇ = 5."
+   },
+   {
+    "topic": "gm-sequences",
+    "q": "A $5000 item loses $900 of value each year. Which recurrence relation models this?",
+    "options": [
+     "V₀ = 5000, V_{n+1} = 0.82 V_{n}",
+     "V₀ = 5000, V_{n+1} = V_{n} − 900",
+     "V₀ = 900, V_{n+1} = V_{n} − 5000",
+     "V₀ = 5000, V_{n+1} = V_{n} + 900"
+    ],
+    "answer": 1,
+    "why": "A constant dollar loss is a linear recurrence."
+   },
+   {
+    "topic": "gm-finance",
+    "q": "A shop marks up a $85 item by 30%. The selling price is:",
+    "options": [
+     "$115.00",
+     "$25.50",
+     "$110.50",
+     "$59.50"
+    ],
+    "answer": 2,
+    "why": "85 × 1.3 = 110.50."
+   },
+   {
+    "topic": "gm-finance",
+    "q": "$8000 is invested at 5% p.a. compounding quarterly. Its value after 3 years is closest to:",
+    "options": [
+     "$9261.00",
+     "$9286.04",
+     "$9200.00",
+     "$14 366.85"
+    ],
+    "answer": 1,
+    "why": "8000 × 1.0125^{12} ≈ 9286.04."
+   },
+   {
+    "topic": "gm-finance",
+    "q": "5 kg of rice costs $17.50. At the same unit price, 8 kg costs:",
+    "options": [
+     "$28.00",
+     "$22.50",
+     "$10.94",
+     "$140.00"
+    ],
+    "answer": 0,
+    "why": "$3.50 per kg × 8."
+   },
+   {
+    "topic": "gm-linear",
+    "q": "The x-intercept of y = 3 + 0.5x is:",
+    "options": [
+     "(−6, 0)",
+     "(6, 0)",
+     "(0, 3)",
+     "(−1.5, 0)"
+    ],
+    "answer": 0,
+    "why": "0 = 3 + 0.5x gives x = −6."
+   },
+   {
+    "topic": "gm-linear",
+    "q": "A technician charges C = 70 + 90h dollars for h hours. A bill of $340 is for:",
+    "options": [
+     "4 hours",
+     "3 hours",
+     "3.8 hours",
+     "4.6 hours"
+    ],
+    "answer": 1,
+    "why": "(340 − 70) ÷ 90 = 3."
+   },
+   {
+    "topic": "gm-linear",
+    "q": "Postage is $9 for 0 < w ≤ 0.5, $12 for 0.5 < w ≤ 1 and $16 for 1 < w ≤ 3 (w in kg). Sending a 0.5 kg parcel and a 1.2 kg parcel costs:",
+    "options": [
+     "$28",
+     "$16",
+     "$21",
+     "$25"
+    ],
+    "answer": 3,
+    "why": "0.5 kg is in the first step ($9) and 1.2 kg is in the third ($16)."
+   },
+   {
+    "topic": "gm-matrices",
+    "q": "The determinant of [[5,3],[2,4]] is:",
+    "options": [
+     "26",
+     "−14",
+     "7",
+     "14"
+    ],
+    "answer": 3,
+    "why": "5 × 4 − 3 × 2 = 14."
+   },
+   {
+    "topic": "gm-matrices",
+    "q": "A = [[0,1],[2,0]]. A² equals:",
+    "options": [
+     "[[0,1],[4,0]]",
+     "[[0,2],[4,0]]",
+     "[[2,0],[0,2]]",
+     "[[4,0],[0,1]]"
+    ],
+    "answer": 2,
+    "why": "Multiply rows of A by columns of A."
+   },
+   {
+    "topic": "gm-matrices",
+    "q": "The matrix [[k,6],[2,3]] has no inverse when k equals:",
+    "options": [
+     "4",
+     "−4",
+     "9",
+     "0"
+    ],
+    "answer": 0,
+    "why": "The determinant 3k − 12 is zero."
+   },
+   {
+    "topic": "gm-bivariate",
+    "q": "In a study of how weekly rainfall affects a dam’s water level, the response variable is:",
+    "options": [
+     "the rainfall",
+     "the week number",
+     "the dam’s name",
+     "the water level"
+    ],
+    "answer": 3,
+    "why": "The water level is what is being predicted."
+   },
+   {
+    "topic": "gm-bivariate",
+    "q": "A line of good fit for mass w (kg) against height h (cm) is w = −60 + 0.75h. The predicted mass at h = 170 is:",
+    "options": [
+     "127.5 kg",
+     "67.5 kg",
+     "60.75 kg",
+     "187.5 kg"
+    ],
+    "answer": 1,
+    "why": "−60 + 0.75 × 170 = 67.5."
+   },
+   {
+    "topic": "gm-bivariate",
+    "q": "Among primary school children, shoe size and reading score are strongly positively associated. The best conclusion is that:",
+    "options": [
+     "bigger shoes improve reading",
+     "reading makes feet grow",
+     "the association must be a calculation error",
+     "age is likely to be affecting both"
+    ],
+    "answer": 3,
+    "why": "Older children have bigger feet and read better."
+   },
+   {
+    "topic": "gm-networks",
+    "q": "A graph has 12 edges. The sum of its vertex degrees is:",
+    "options": [
+     "24",
+     "12",
+     "11",
+     "6"
+    ],
+    "answer": 0,
+    "why": "Each edge adds 2 to the total."
+   },
+   {
+    "topic": "gm-networks",
+    "q": "A tree has 15 edges. It has how many vertices?",
+    "options": [
+     "15",
+     "14",
+     "16",
+     "30"
+    ],
+    "answer": 2,
+    "why": "A tree has one more vertex than edges."
+   },
+   {
+    "topic": "gm-networks",
+    "q": "A connected planar graph has 6 vertices, each of degree 4. How many faces does it have?",
+    "options": [
+     "6",
+     "12",
+     "8",
+     "4"
+    ],
+    "answer": 2,
+    "why": "e = 24 ÷ 2 = 12 and f = 2 − 6 + 12 = 8."
+   },
+   {
+    "topic": "gm-variation",
+    "q": "y varies inversely with x, and y = 12 when x = 5. When x = 15, y equals:",
+    "options": [
+     "36",
+     "22",
+     "4",
+     "2"
+    ],
+    "answer": 2,
+    "why": "xy = 60, so y = 60 ÷ 15."
+   },
+   {
+    "topic": "gm-variation",
+    "q": "y varies directly with x². If x increases by 50%, y increases by:",
+    "options": [
+     "50%",
+     "125%",
+     "100%",
+     "225%"
+    ],
+    "answer": 1,
+    "why": "y is multiplied by 1.5² = 2.25."
+   },
+   {
+    "topic": "gm-variation",
+    "q": "If log_{10}(x) = −2, then x equals:",
+    "options": [
+     "−100",
+     "0.01",
+     "−20",
+     "0.02"
+    ],
+    "answer": 1,
+    "why": "x = 10^{−2}."
+   },
+   {
+    "topic": "gm-measurement",
+    "q": "The exact length of an arc with radius 9 cm and angle 80° is:",
+    "options": [
+     "18π cm",
+     "4π cm",
+     "8π cm",
+     "2π cm"
+    ],
+    "answer": 1,
+    "why": "π × 9 × 80 ÷ 180 = 4π."
+   },
+   {
+    "topic": "gm-measurement",
+    "q": "0.0040765 rounded to 3 significant figures is:",
+    "options": [
+     "0.004",
+     "0.00407",
+     "0.0041",
+     "0.00408"
+    ],
+    "answer": 3,
+    "why": "The significant figures are 4, 0 and 7, and the following 6 rounds the 7 up."
+   },
+   {
+    "topic": "gm-measurement",
+    "q": "A cone’s radius is doubled and its height is halved. Its volume is:",
+    "options": [
+     "unchanged",
+     "halved",
+     "doubled",
+     "multiplied by 4"
+    ],
+    "answer": 2,
+    "why": "The factor is 2² × ½ = 2."
+   },
+   {
+    "topic": "gm-trig",
+    "q": "A ramp rises 1.2 m over a horizontal distance of 8 m. Its angle to the ground is closest to:",
+    "options": [
+     "8.6°",
+     "81.5°",
+     "6.7°",
+     "8.5°"
+    ],
+    "answer": 3,
+    "why": "tan^{−1}(1.2 ÷ 8) ≈ 8.5°."
+   },
+   {
+    "topic": "gm-trig",
+    "q": "In a triangle, A = 40°, B = 75° and a = 12 cm. Side b is closest to:",
+    "options": [
+     "8.0 cm",
+     "18.0 cm",
+     "22.5 cm",
+     "16.8 cm"
+    ],
+    "answer": 1,
+    "why": "b = 12 sin 75° ÷ sin 40° ≈ 18.0."
+   },
+   {
+    "topic": "gm-trig",
+    "q": "A hiker walks 8 km due south, then 6 km due west. The bearing the hiker must take to walk straight back to the start is:",
+    "options": [
+     "217°T",
+     "053°T",
+     "037°T",
+     "233°T"
+    ],
+    "answer": 2,
+    "why": "The bearing from the start is about 217°T; the reverse is 180° less."
+   }
+  ],
+  "written": [
+   {
+    "topic": "gm-data",
+    "q": "Reaction times (hundredths of a second):\nGroup P: 21, 23, 24, 26, 27, 29, 30, 32, 34, 35, 48\nGroup Q: 18, 19, 21, 22, 23, 24, 25, 26, 27, 29, 41\na) Give the five-number summary for Group Q.\nb) Show whether the largest value in each group is a possible outlier.\nc) Compare the centre and spread of the two groups.",
+    "marks": 5,
+    "tech": "active",
+    "hints": [
+     "With 11 values the median is the 6th; leave it out when finding the quartiles.",
+     "Find each group’s own upper fence, Q₃ + 1.5 × IQR."
+    ],
+    "solution": "a) 18, 21, 24, 27, 41 [1]\nb) P: upper fence = 34 + 1.5 × 10 = 49, so 48 is not an outlier [1]. Q: upper fence = 27 + 1.5 × 6 = 36, so 41 is a possible outlier [1]\nc) Group Q reacts faster on average: median 24 compared with 29 [1]. Group Q is also more consistent: IQR 6 compared with 10 [1]"
+   },
+   {
+    "topic": "gm-sequences",
+    "q": "Two salary offers for the first year (n = 0):\nOffer X: $52 000, rising by $2500 each year\nOffer Y: $50 000, rising by 5.5% each year\na) Write an explicit rule for each offer.\nb) Find both salaries when n = 4.\nc) Find the first value of n for which Offer Y pays more.",
+    "marks": 5,
+    "tech": "active",
+    "hints": [
+     "One rule is arithmetic and the other geometric.",
+     "Tabulate both rules on your calculator."
+    ],
+    "solution": "a) X_{n} = 52 000 + 2500n [1]; Y_{n} = 50 000 × 1.055^{n} [1]\nb) X₄ = $62 000 and Y₄ ≈ $61 941.23 [1]\nc) X₅ = $64 500 and Y₅ ≈ $65 348.00 [1], so Offer Y first pays more when n = 5 [1]"
+   },
+   {
+    "topic": "gm-finance",
+    "q": "A $38 000 van is bought with a 20% deposit. The rest is borrowed at 7% p.a. simple interest and repaid in 36 equal monthly instalments over 3 years.\na) Find the monthly instalment.\nb) The van depreciates at 16% p.a. reducing balance. Find its value after 3 years.\nc) The price of a new van rises with inflation of 3% p.a. How much extra, beyond the old van’s value, is needed to replace it after 3 years?",
+    "marks": 5,
+    "tech": "active",
+    "hints": [
+     "Interest is charged only on the amount borrowed.",
+     "For c), find the new price after 3 years, then subtract your answer to b)."
+    ],
+    "solution": "a) Borrowed $30 400; interest = 30 400 × 0.07 × 3 = $6384 [1]; instalment = 36 784 ÷ 36 ≈ $1021.78 [1]\nb) 38 000 × 0.84³ ≈ $22 522.75 [1]\nc) New price = 38 000 × 1.03³ ≈ $41 523.63 [1]; extra = 41 523.63 − 22 522.75 = $19 000.88 [1]"
+   },
+   {
+    "topic": "gm-linear",
+    "q": "A school stall has a fixed cost of $180 plus $2.50 per wrap made. Wraps sell for $7 each, and every wrap made is sold.\na) Write rules for the cost C and revenue R for n wraps.\nb) Find the break-even number of wraps.\nc) Find the profit from 150 wraps.\nd) What selling price would let the stall break even at 30 wraps?",
+    "marks": 5,
+    "tech": "active",
+    "hints": [
+     "Break even means R = C.",
+     "For d), find the total cost of 30 wraps and share it between them."
+    ],
+    "solution": "a) C = 180 + 2.5n and R = 7n [1]\nb) 7n = 180 + 2.5n [1], so n = 40 [1]\nc) Profit = 1050 − 555 = $495 [1]\nd) Cost of 30 wraps = $255, so price = 255 ÷ 30 = $8.50 [1]"
+   },
+   {
+    "topic": "gm-matrices",
+    "q": "A kiosk sells pies ($6), drinks ($4) and salads ($9).\nSaturday: 12 pies, 8 drinks, 5 salads\nSunday: 10 pies, 15 drinks, 4 salads\na) Use a matrix product to find each day’s takings.\nb) Another stall sells 4 burgers and 3 juices for $34.50, and 2 burgers and 5 juices for $29.50. Write this as a matrix equation.\nc) Use an inverse matrix to find the price of each item.",
+    "marks": 5,
+    "tech": "active",
+    "hints": [
+     "Make a 2 × 3 sales matrix and a 3 × 1 price matrix.",
+     "X = A^{−1}B, with the inverse on the left."
+    ],
+    "solution": "a) [[12,8,5],[10,15,4]] × [[6],[4],[9]] [1] = [[149],[156]], so $149 and $156 [1]\nb) [[4,3],[2,5]] × [[b],[j]] = [[34.5],[29.5]] [1]\nc) A^{−1} = (1/14) × [[5,−3],[−2,4]] [1]; X = A^{−1}B gives a burger $6.00 and a juice $3.50 [1]"
+   },
+   {
+    "topic": "gm-bivariate",
+    "q": "A line of good fit for weekly rent R dollars against distance d km from the city centre passes through (5, 620) and (30, 470). The data cover 2 ≤ d ≤ 35.\na) Find the equation of the line.\nb) Interpret the slope.\nc) Predict the rent at 18 km.\nd) Comment on using the line at 70 km.",
+    "marks": 5,
+    "tech": "active",
+    "hints": [
+     "Calculate the slope first.",
+     "Check 70 against the range of the data."
+    ],
+    "solution": "a) b = (470 − 620) ÷ 25 = −6 [1]; R = 650 − 6d [1]\nb) On average, rent falls by $6 a week for each extra kilometre from the centre [1]\nc) R = 650 − 6 × 18 = $542 [1]\nd) It gives $230, but this is extrapolation well beyond 35 km, so it is unreliable [1]"
+   },
+   {
+    "topic": "gm-networks",
+    "q": "Roads between six towns (km):\nOP 6, OQ 4, PQ 3, PR 5, QS 10, RS 2, RT 8, ST 4\na) Find the shortest path from O to T and its length.\nb) Fibre cable is to link all towns along these roads using the least length. Find a minimum spanning tree and its length.\nc) Can a road inspector drive every road exactly once? Explain.",
+    "marks": 5,
+    "tech": "active",
+    "hints": [
+     "Work outwards from O, recording the best distance to each town.",
+     "For c), count the odd-degree vertices."
+    ],
+    "solution": "a) O–P–R–S–T [1], 17 km [1]\nb) RS 2, PQ 3, OQ 4, ST 4, PR 5 [1]; total 18 km [1]\nc) No: P, Q, R and S all have odd degree, and an Eulerian trail needs exactly 0 or 2 odd vertices [1]"
+   },
+   {
+    "topic": "gm-variation",
+    "q": "The fuel y litres used by a boat on a fixed-time run at speed x km/h:\nx: 10, 20, 30, 40\ny: 8, 17, 32, 53\na) List the values of x².\nb) Find the rule y = kx² + c.\nc) Predict y when x = 50.\nd) Find the speed at which 113 L is used, according to the model.",
+    "marks": 5,
+    "tech": "active",
+    "hints": [
+     "Plot y against x².",
+     "The gradient is the change in y divided by the change in x²."
+    ],
+    "solution": "a) 100, 400, 900, 1600 [1]\nb) k = (53 − 8) ÷ (1600 − 100) = 0.03 [1]; c = 8 − 0.03 × 100 = 5, so y = 0.03x² + 5 [1]\nc) y = 0.03 × 2500 + 5 = 80 L [1]\nd) 113 = 0.03x² + 5 gives x² = 3600, so x = 60 km/h [1]"
+   },
+   {
+    "topic": "gm-measurement",
+    "q": "A cylindrical water tank has radius 1.2 m and height 2.1 m.\na) Find its capacity to the nearest 100 L.\nb) 25 mm of rain falls on a 150 m² roof and all of it drains into the tank. By how much does the water level rise, to the nearest cm? (Assume the tank does not overflow.)\nc) The curved side and top are to be painted once. One tin covers 9 m². How many tins are needed?",
+    "marks": 5,
+    "tech": "active",
+    "hints": [
+     "1 m³ = 1000 L, and 25 mm = 0.025 m.",
+     "Rise = volume of water ÷ area of the tank’s base."
+    ],
+    "solution": "a) V = π × 1.2² × 2.1 ≈ 9.50 m³, about 9500 L [1]\nb) Water = 150 × 0.025 = 3.75 m³ [1]; rise = 3.75 ÷ (π × 1.2²) ≈ 0.83 m, or 83 cm [1]\nc) Area = 2π × 1.2 × 2.1 + π × 1.2² ≈ 20.4 m² [1]; 20.4 ÷ 9 ≈ 2.3, so 3 tins [1]"
+   },
+   {
+    "topic": "gm-trig",
+    "q": "A yacht sails from port P for 24 km on a bearing of 065°T to Q, then 32 km on a bearing of 145°T to R.\na) Find the distance PR to 1 decimal place.\nb) Find the bearing of R from P to the nearest degree.\nc) Find the area of triangle PQR to 1 decimal place.",
+    "marks": 5,
+    "tech": "active",
+    "hints": [
+     "The angle inside the triangle at Q is 180° minus the change in bearing.",
+     "Find angle QPR with the sine rule, then add it to 065°."
+    ],
+    "solution": "a) Angle PQR = 100°; PR² = 24² + 32² − 2 × 24 × 32 × cos 100° [1], PR ≈ 43.2 km [1]\nb) sin(QPR) = 32 sin 100° ÷ PR, so angle QPR ≈ 46.8° [1]; bearing = 065° + 46.8° ≈ 112°T [1]\nc) Area = ½ × 24 × 32 × sin 100° ≈ 378.2 km² [1]"
+   }
+  ]
+ }
+}

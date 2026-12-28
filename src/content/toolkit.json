@@ -1,0 +1,1090 @@
+{
+ "sheets": {
+  "gm-data": {
+   "formulas": [
+    "Mean: x̄ = Σx ÷ n (Σx = sum of the values, n = number of values)",
+    "Sample standard deviation: s = √(Σ(x − x̄)² ÷ (n − 1)) (typical distance from the mean; use CAS Sx or sx, not σx)",
+    "Median position: (n + 1) ÷ 2 (position in the ordered list)",
+    "Range = max − min; IQR = Q_{3} − Q_{1} (spread of the middle 50%)",
+    "Fences: lower = Q_{1} − 1.5 × IQR, upper = Q_{3} + 1.5 × IQR (values outside are possible outliers)",
+    "68–95–99.7 rule: x̄ ± 1s, ± 2s, ± 3s (bell-shaped data only)",
+    "Percentage frequency = frequency ÷ total × 100"
+   ],
+   "methods": [
+    {
+     "h": "Five-number summary and outlier check",
+     "steps": [
+      "Order the data.",
+      "Find the median; then Q_{1} and Q_{3} as medians of each half (leave the median out of the halves if n is odd).",
+      "Calculate the IQR and both fences.",
+      "State which values, if any, lie outside the fences."
+     ],
+     "example": "Data: 3, 5, 6, 8, 9, 11, 24. Median 8, Q_{1} = 5, Q_{3} = 11, IQR = 6. Upper fence 11 + 9 = 20, so 24 is a possible outlier."
+    },
+    {
+     "h": "Describe a distribution",
+     "steps": [
+      "Shape: symmetrical, positively skewed or negatively skewed.",
+      "Centre: median (or mean) with units.",
+      "Spread: IQR and range (or standard deviation).",
+      "Outliers: name them or say there are none.",
+      "Write it in the context of the variable."
+     ],
+     "example": "“Commute times are positively skewed, with median 22 min, IQR 9 min and one possible outlier at 75 min.”"
+    },
+    {
+     "h": "Compare two groups",
+     "steps": [
+      "Use parallel boxplots or a back-to-back stem plot.",
+      "Compare medians with numbers.",
+      "Compare IQRs (and ranges) with numbers.",
+      "Mention outliers, then answer the question asked."
+     ],
+     "example": "“Class A has the higher median (68 vs 61) and is more consistent (IQR 10 vs 18).”"
+    },
+    {
+     "h": "Use the 68–95–99.7 rule",
+     "steps": [
+      "Work out how many standard deviations each boundary is from the mean.",
+      "Sketch a bell curve and shade.",
+      "Add or subtract the halves (34%, 47.5%, 49.85%)."
+     ],
+     "example": "Mean 170, s = 6. Percentage above 182 (2s above) = 50 − 47.5 = 2.5%."
+    }
+   ]
+  },
+  "gm-sequences": {
+   "formulas": [
+    "Arithmetic recurrence: t_{0} = a, t_{n+1} = t_{n} + d (a = starting value, d = common difference)",
+    "Arithmetic explicit rule: t_{n} = a + nd (n = number of steps from t_{0})",
+    "Geometric recurrence: t_{0} = a, t_{n+1} = R × t_{n} (R = common ratio)",
+    "Geometric explicit rule: t_{n} = a × R^{n}",
+    "Tests: d = t_{n+1} − t_{n}; R = t_{n+1} ÷ t_{n}",
+    "Percentage growth R = 1 + r/100; percentage decay R = 1 − r/100"
+   ],
+   "methods": [
+    {
+     "h": "Identify the type and write the rule",
+     "steps": [
+      "Check differences; if not constant, check ratios.",
+      "State a = t_{0} and d or R.",
+      "Write both the recurrence relation and the explicit rule."
+     ],
+     "example": "5, 15, 45, 135: ratios are 3, so t_{0} = 5, t_{n+1} = 3t_{n} and t_{n} = 5 × 3^{n}."
+    },
+    {
+     "h": "Find a particular term",
+     "steps": [
+      "Check whether the first term is t_{0}.",
+      "Substitute n into the explicit rule.",
+      "Round only at the end."
+     ],
+     "example": "t_{n} = 40 + 7n: t_{12} = 40 + 84 = 124."
+    },
+    {
+     "h": "When does it first pass a value?",
+     "steps": [
+      "Write the rule.",
+      "Generate a table on CAS (or solve).",
+      "Give the first whole n that satisfies the condition and show the values either side."
+     ],
+     "example": "200 × 1.1^{n} > 300: n = 4 gives 292.82, n = 5 gives 322.10, so n = 5."
+    },
+    {
+     "h": "Describe long-term behaviour",
+     "steps": [
+      "Arithmetic: d > 0 increasing, d < 0 decreasing.",
+      "Geometric: R > 1 grows, 0 < R < 1 decays to 0, −1 < R < 0 oscillates towards 0.",
+      "Say what this means in context."
+     ],
+     "example": "t_{0} = 64, R = −0.5 gives 64, −32, 16, −8: oscillating, approaching 0."
+    }
+   ]
+  },
+  "gm-finance": {
+   "formulas": [
+    "Percentage change = (new − old) ÷ old × 100",
+    "Increase/decrease by r%: new = old × (1 ± r/100)",
+    "GST: price with GST = price × 1.1; GST in a GST-inclusive price = price ÷ 11",
+    "Simple interest: I = Prn/100 (P principal, r % per year, n years)",
+    "Flat rate depreciation: V_{n} = V_{0} − nd, d = (r/100) × V_{0}",
+    "Unit cost depreciation: V_{n} = V_{0} − nd, d = cost per unit, n = number of units",
+    "Compound interest: V_{n} = V_{0} × R^{n}, R = 1 + r/(100k) (k periods per year, n = number of periods)",
+    "Reducing balance: V_{n} = V_{0} × (1 − r/100)^{n}",
+    "Inflation: future price = P × (1 + i/100)^{n}; spending power = M ÷ (1 + i/100)^{n}"
+   ],
+   "methods": [
+    {
+     "h": "Compound interest investment or loan",
+     "steps": [
+      "Convert the rate to a rate per period.",
+      "Convert the time to a number of periods.",
+      "Use V_{n} = V_{0} × R^{n}.",
+      "Interest = V_{n} − V_{0}."
+     ],
+     "example": "$2000 at 6% p.a. compounding quarterly for 3 years: 2000 × 1.015^{12} ≈ $2391.24; interest $391.24."
+    },
+    {
+     "h": "Depreciation",
+     "steps": [
+      "Decide: same dollars (flat or unit cost) or same percentage (reducing balance).",
+      "Write the recurrence relation.",
+      "Use the explicit rule and state the value with units."
+     ],
+     "example": "$9000 machine, $0.05 per item: after 40 000 items, 9000 − 2000 = $7000."
+    },
+    {
+     "h": "Mark-up, discount and GST",
+     "steps": [
+      "Apply each change as a multiplier, in order.",
+      "To work backwards, divide by the multiplier."
+     ],
+     "example": "Shelf price $99 includes GST: price before GST = 99 ÷ 1.1 = $90; GST = $9."
+    },
+    {
+     "h": "Compare purchase options",
+     "steps": [
+      "Find the total paid under each option (repayments, fees, interest).",
+      "Compare with the cash price.",
+      "Recommend one and mention a non-money factor."
+     ],
+     "example": "$900 item: buy now pay later is 4 × $225 plus a $10 fee = $910, which is $10 more than cash."
+    },
+    {
+     "h": "Unit price comparison",
+     "steps": [
+      "Divide each price by its quantity in the same unit.",
+      "Choose the lowest unit price."
+     ],
+     "example": "$4.20 for 350 g is $1.20 per 100 g; $5.50 for 500 g is $1.10 per 100 g, so the larger is better value."
+    }
+   ]
+  },
+  "gm-linear": {
+   "formulas": [
+    "Linear rule: y = a + bx (a = y-intercept or initial value, b = gradient or rate of change)",
+    "Gradient: b = (y_{2} − y_{1}) ÷ (x_{2} − x_{1})",
+    "Intercepts of Ax + By = C: x-intercept C/A (y = 0), y-intercept C/B (x = 0)",
+    "Simultaneous equations: the solution is the intersection point (x, y)",
+    "Step and line segment graphs: filled circle = included, open circle = not included"
+   ],
+   "methods": [
+    {
+     "h": "Build a linear model",
+     "steps": [
+      "Define the variables with units.",
+      "Identify the fixed amount (a) and the rate (b).",
+      "Write y = a + bx.",
+      "State the domain."
+     ],
+     "example": "Hire costs $50 plus $12 per hour, up to 8 hours: C = 50 + 12h, 0 < h ≤ 8."
+    },
+    {
+     "h": "Equation through two points",
+     "steps": [
+      "Calculate the gradient.",
+      "Substitute one point to find a.",
+      "Check with the other point."
+     ],
+     "example": "(2, 11) and (6, 23): b = 3, a = 11 − 6 = 5, so y = 5 + 3x."
+    },
+    {
+     "h": "Simultaneous equations (break-even)",
+     "steps": [
+      "Write two equations in words first, then symbols.",
+      "Solve by substitution, elimination or CAS.",
+      "Answer in a sentence and check in both equations."
+     ],
+     "example": "x + y = 10 and 2x + 5y = 29: x = 10 − y, so 20 + 3y = 29, y = 3, x = 7."
+    },
+    {
+     "h": "Piecewise linear model",
+     "steps": [
+      "Find which interval the input is in.",
+      "Use only that rule.",
+      "At boundaries, check which end is included."
+     ],
+     "example": "Parking: $5 for 0 < t ≤ 1 hour, $9 for 1 < t ≤ 3 hours. 1 hour costs $5; 1.5 hours costs $9."
+    }
+   ]
+  },
+  "gm-matrices": {
+   "formulas": [
+    "Order: rows × columns",
+    "Product AB exists if columns of A = rows of B; (m × n)(n × p) gives m × p",
+    "Determinant of [[a,b],[c,d]]: det = ad − bc",
+    "Inverse: (1/det) × [[d,−b],[−c,a]] (none if det = 0)",
+    "Matrix equation: AX = B gives X = A^{−1}B",
+    "Transition: S_{n+1} = TS_{n}, so S_{n} = T^{n}S_{0} (T columns = from, rows = to; columns add to 1)",
+    "Communication: M² counts two-step links; M + M² counts one-step plus two-step links"
+   ],
+   "methods": [
+    {
+     "h": "Cost or revenue with a matrix product",
+     "steps": [
+      "Arrange quantities with items as columns.",
+      "Arrange prices as a column matrix in the same item order.",
+      "Multiply and label each row of the answer."
+     ],
+     "example": "[[4,2]] × [[3],[5]] = [[22]]: 4 items at $3 and 2 at $5 cost $22."
+    },
+    {
+     "h": "Solve simultaneous equations",
+     "steps": [
+      "Write both equations in the same variable order.",
+      "Form AX = B.",
+      "Check det ≠ 0.",
+      "Calculate X = A^{−1}B (inverse goes on the LEFT)."
+     ],
+     "example": "2x + y = 7, x + y = 4: det = 1, X = [[1,−1],[−1,2]] × [[7],[4]] = [[3],[1]]."
+    },
+    {
+     "h": "Transition matrix",
+     "steps": [
+      "List the states in one order and use it for both T and S.",
+      "Fill each column with the from-state percentages as decimals.",
+      "Iterate S_{n+1} = TS_{n}.",
+      "For the long run, use a large power such as T^{50}."
+     ],
+     "example": "T = [[0.7,0.2],[0.3,0.8]], S_{0} = [[100],[100]]: S_{1} = [[90],[110]]; long run [[80],[120]]."
+    },
+    {
+     "h": "Communication matrix",
+     "steps": [
+      "Put 1 where the row person can contact the column person.",
+      "Square the matrix for links through one other person.",
+      "Ignore leading-diagonal entries if asked about contacting others."
+     ],
+     "example": "If A contacts B and B contacts C, then M² has a 1 in row A, column C."
+    }
+   ]
+  },
+  "gm-bivariate": {
+   "formulas": [
+    "Line of good fit: y = a + bx (x = explanatory variable, y = response variable)",
+    "Slope: b = (y_{2} − y_{1}) ÷ (x_{2} − x_{1}), using two points on the line",
+    "Intercept: a = y_{1} − bx_{1}",
+    "Interpolation: inside the data range; extrapolation: outside it"
+   ],
+   "methods": [
+    {
+     "h": "Describe an association",
+     "steps": [
+      "State direction (positive or negative).",
+      "State form (linear or non-linear).",
+      "State strength (strong, moderate, weak).",
+      "Name both variables and any unusual points."
+     ],
+     "example": "“There is a strong, positive, linear association between hours practised and score.”"
+    },
+    {
+     "h": "Find and use a line of good fit",
+     "steps": [
+      "Draw the line by eye with points balanced either side.",
+      "Read two well-separated points ON the line.",
+      "Calculate b, then a.",
+      "Substitute to predict."
+     ],
+     "example": "Line through (2, 30) and (10, 70): b = 5, a = 20, y = 20 + 5x; at x = 7, y = 55."
+    },
+    {
+     "h": "Interpret slope and intercept",
+     "steps": [
+      "Slope: “On average, y is predicted to increase/decrease by |b| (units) for each 1 (unit) increase in x.”",
+      "Intercept: “When x = 0, y is predicted to be a.” Say if that makes no sense."
+     ],
+     "example": "Price = 25 000 − 1800 × age: predicted price falls $1800 per extra year of age."
+    },
+    {
+     "h": "Comment on reliability and cause",
+     "steps": [
+      "Check whether the x-value is inside the data.",
+      "Consider the strength of the association.",
+      "Never claim causation from a scatterplot; suggest another possible variable."
+     ],
+     "example": "Shoe size and reading score may rise together in children because both depend on age."
+    }
+   ]
+  },
+  "gm-networks": {
+   "formulas": [
+    "Sum of degrees = 2 × number of edges",
+    "Euler’s formula (connected planar graph): v − e + f = 2 (f includes the outside face)",
+    "Tree / spanning tree on n vertices: n − 1 edges, no cycles",
+    "Eulerian trail: connected with 0 or 2 odd vertices; Eulerian circuit: 0 odd vertices",
+    "Adjacency matrix: entry = number of edges between the row and column vertices"
+   ],
+   "methods": [
+    {
+     "h": "Euler’s formula problem",
+     "steps": [
+      "Check the graph is connected and planar.",
+      "Substitute the two known values.",
+      "If degrees are given, first find e = (sum of degrees) ÷ 2."
+     ],
+     "example": "v = 6, e = 9: f = 2 − 6 + 9 = 5."
+    },
+    {
+     "h": "Is there an Eulerian trail or circuit?",
+     "steps": [
+      "Find every degree.",
+      "Count the odd ones.",
+      "State the conclusion with the reason; a trail with 2 odd vertices starts at one and ends at the other."
+     ],
+     "example": "Degrees 2, 3, 3, 4: two odd vertices, so a trail exists but not a circuit."
+    },
+    {
+     "h": "Shortest path by inspection",
+     "steps": [
+      "List the sensible routes from start to finish.",
+      "Total each one.",
+      "State the route and its length."
+     ],
+     "example": "A→B→D = 4 + 7 = 11; A→C→D = 5 + 2 = 7, so A–C–D is shortest."
+    },
+    {
+     "h": "Minimum spanning tree (Prim or Kruskal)",
+     "steps": [
+      "Prim: start at a vertex and keep adding the cheapest edge to a new vertex.",
+      "Kruskal: add the cheapest edges, skipping any that make a cycle.",
+      "Stop at n − 1 edges; list them and total."
+     ],
+     "example": "AB 2, BC 3, AC 4, CD 1: take CD, AB, BC; total 6 (AC would make a cycle)."
+    }
+   ]
+  },
+  "gm-variation": {
+   "formulas": [
+    "Direct variation: y = kx (y ∝ x); y/x = k",
+    "Inverse variation: y = k/x (y ∝ 1/x); xy = k",
+    "Squared model: y = kx² + c (plot y against x²)",
+    "Reciprocal model: y = k/x (plot y against 1/x)",
+    "Log model: y = k log_{10}(x) + c (plot y against log_{10}(x))",
+    "Log scale: if log_{10}(x) = p then x = 10^{p}; a difference of 1 means a factor of 10"
+   ],
+   "methods": [
+    {
+     "h": "Solve a variation problem",
+     "steps": [
+      "Write the general rule with k.",
+      "Substitute the known pair to find k.",
+      "Write the specific rule, then solve."
+     ],
+     "example": "y varies inversely with x, y = 6 when x = 4: k = 24; when x = 8, y = 3."
+    },
+    {
+     "h": "Transform to linearity",
+     "steps": [
+      "Choose x², 1/x or log_{10}(x) from the shape.",
+      "Make a new row of transformed values.",
+      "Check the new plot is linear.",
+      "Gradient = k, intercept = c; write the rule in terms of x."
+     ],
+     "example": "x: 1, 2, 3; y: 5, 14, 29. x²: 1, 4, 9; gradient 3, intercept 2, so y = 3x² + 2."
+    },
+    {
+     "h": "Work with a log scale",
+     "steps": [
+      "Take log_{10} of each value to place it.",
+      "To compare, subtract the logs: ratio = 10^{difference}."
+     ],
+     "example": "Magnitude 6 versus 4: ground-motion amplitude ratio is 10^{2} = 100."
+    }
+   ]
+  },
+  "gm-measurement": {
+   "formulas": [
+    "Conversions: 1 m² = 10 000 cm²; 1 m³ = 1 000 000 cm³ = 1000 L; 1 cm³ = 1 mL",
+    "Areas: triangle ½bh; trapezium ½(a + b)h; circle πr² (circumference 2πr)",
+    "Arc length = (θ/360) × 2πr; sector area = (θ/360) × πr² (θ in degrees)",
+    "Prism/cylinder V = base area × h; pyramid/cone V = ⅓ × base area × h; sphere V = (4/3)πr³",
+    "Surface area: cylinder 2πr² + 2πrh; sphere 4πr²; cone πr² + πrs (s = slant height)",
+    "3D diagonal of a box: d = √(l² + w² + h²)",
+    "Similarity: length factor k, area factor k², volume factor k³"
+   ],
+   "methods": [
+    {
+     "h": "Composite shapes and solids",
+     "steps": [
+      "Split into simple parts.",
+      "Write the formula for each part.",
+      "Add or subtract; for surface area count only exposed faces.",
+      "Round at the end with units."
+     ],
+     "example": "10 m × 4 m rectangle with a semicircle of diameter 4 m: 40 + ½π(2)² ≈ 46.28 m²."
+    },
+    {
+     "h": "Scale with similar objects",
+     "steps": [
+      "Find k = new length ÷ old length.",
+      "Use k² for area or k³ for volume.",
+      "To go backwards, take the square root or cube root."
+     ],
+     "example": "Volumes 8 L and 27 L: k = ∛(27/8) = 1.5, so areas are in the ratio 2.25."
+    },
+    {
+     "h": "Show triangles are similar",
+     "steps": [
+      "Match corresponding vertices.",
+      "Give the condition: AAA, SSS in proportion, SAS in proportion, or RHS.",
+      "Write equal ratios and solve."
+     ],
+     "example": "A 2 m pole casts a 3 m shadow; a tree casts 12 m: height = 12 × 2/3 = 8 m."
+    },
+    {
+     "h": "Rounding and scientific notation",
+     "steps": [
+      "Keep full calculator values until the end.",
+      "Significant figures start at the first non-zero digit.",
+      "a × 10^{n} needs 1 ≤ a < 10."
+     ],
+     "example": "0.0004567 = 4.567 × 10^{−4} ≈ 4.6 × 10^{−4} (2 significant figures)."
+    }
+   ]
+  },
+  "gm-trig": {
+   "formulas": [
+    "Pythagoras: c² = a² + b² (c = hypotenuse)",
+    "sin θ = O/H; cos θ = A/H; tan θ = O/A",
+    "Sine rule: a/sin A = b/sin B = c/sin C (side a is opposite angle A)",
+    "Cosine rule: c² = a² + b² − 2ab cos C; cos C = (a² + b² − c²) ÷ (2ab)",
+    "Area: ½bh; ½ab sin C; √(s(s − a)(s − b)(s − c)) with s = (a + b + c)/2",
+    "True bearing: clockwise from north, three figures; back bearing = bearing ± 180°"
+   ],
+   "methods": [
+    {
+     "h": "Right-angled triangle",
+     "steps": [
+      "Sketch and label O, A, H.",
+      "Pick the ratio with the two sides involved.",
+      "Use inverse ratio for an angle.",
+      "Check DEGREE mode."
+     ],
+     "example": "Elevation 35° from 40 m away: height = 40 tan 35° ≈ 28.01 m."
+    },
+    {
+     "h": "Choose sine or cosine rule",
+     "steps": [
+      "Side–angle pair known → sine rule.",
+      "Two sides and included angle, or three sides → cosine rule."
+     ],
+     "example": "Sides 5 and 8 with included angle 60°: c² = 25 + 64 − 40 = 49, so c = 7."
+    },
+    {
+     "h": "Ambiguous case",
+     "steps": [
+      "Use the sine rule to find sin B.",
+      "Take B and 180° − B.",
+      "Keep each value for which the angles total less than 180°."
+     ],
+     "example": "A = 30°, a = 6, b = 10: sin B = 0.8333, B ≈ 56.4° or 123.6°; both work."
+    },
+    {
+     "h": "Bearing problem",
+     "steps": [
+      "Draw a north line at every point.",
+      "Find the interior angle using back bearings.",
+      "Solve the triangle.",
+      "Turn the angle back into a three-figure bearing."
+     ],
+     "example": "Walk 3 km on 000°T then 4 km on 090°T: distance 5 km, bearing from start ≈ 053°T."
+    }
+   ]
+  }
+ },
+ "glossary": [
+  [
+   "Categorical data",
+   "Data that are names or groups rather than amounts."
+  ],
+  [
+   "Nominal",
+   "Categories with no natural order."
+  ],
+  [
+   "Ordinal",
+   "Categories that have an order."
+  ],
+  [
+   "Discrete",
+   "Numerical data that are counted."
+  ],
+  [
+   "Continuous",
+   "Numerical data that are measured and can take any value in a range."
+  ],
+  [
+   "Distribution",
+   "How the values of a variable are spread out."
+  ],
+  [
+   "Median",
+   "The middle value of ordered data."
+  ],
+  [
+   "Interquartile range",
+   "Spread of the middle half: Q_{3} − Q_{1}."
+  ],
+  [
+   "Standard deviation",
+   "A measure of the typical distance of values from the mean."
+  ],
+  [
+   "Outlier",
+   "A value unusually far from the rest."
+  ],
+  [
+   "Skewed",
+   "Having a longer tail on one side."
+  ],
+  [
+   "Sequence",
+   "An ordered list of numbers."
+  ],
+  [
+   "Recurrence relation",
+   "A starting value plus a rule for getting each next term."
+  ],
+  [
+   "Explicit rule",
+   "A formula that gives term n directly."
+  ],
+  [
+   "Common difference",
+   "The amount added each step in an arithmetic sequence."
+  ],
+  [
+   "Common ratio",
+   "The multiplier each step in a geometric sequence."
+  ],
+  [
+   "Principal",
+   "The amount first borrowed or invested."
+  ],
+  [
+   "Simple interest",
+   "Interest calculated only on the principal."
+  ],
+  [
+   "Compound interest",
+   "Interest calculated on the balance, including earlier interest."
+  ],
+  [
+   "Depreciation",
+   "Loss in value of an asset over time or use."
+  ],
+  [
+   "GST",
+   "Goods and services tax of 10%."
+  ],
+  [
+   "Inflation",
+   "The general rise in prices over time."
+  ],
+  [
+   "Mark-up",
+   "Amount added to a cost price to set a selling price."
+  ],
+  [
+   "Unitary method",
+   "Finding the value of one unit first."
+  ],
+  [
+   "Gradient",
+   "Change in y for each 1 unit increase in x."
+  ],
+  [
+   "Intercept",
+   "Where a graph crosses an axis."
+  ],
+  [
+   "Domain",
+   "The input values for which a model applies."
+  ],
+  [
+   "Simultaneous equations",
+   "Equations that must be true at the same time."
+  ],
+  [
+   "Piecewise graph",
+   "A graph made of different rules on different intervals."
+  ],
+  [
+   "Matrix",
+   "A rectangular array of numbers in rows and columns."
+  ],
+  [
+   "Order (of a matrix)",
+   "Number of rows × number of columns."
+  ],
+  [
+   "Identity matrix",
+   "Square matrix with 1s on the leading diagonal and 0s elsewhere."
+  ],
+  [
+   "Determinant",
+   "A number from a square matrix; if 0 there is no inverse."
+  ],
+  [
+   "Inverse matrix",
+   "The matrix that multiplies with A to give the identity."
+  ],
+  [
+   "Transition matrix",
+   "Matrix of proportions moving between states each period."
+  ],
+  [
+   "Steady state",
+   "Values that no longer change from one period to the next."
+  ],
+  [
+   "Explanatory variable",
+   "The variable used to explain or predict."
+  ],
+  [
+   "Response variable",
+   "The variable being predicted."
+  ],
+  [
+   "Association",
+   "A relationship between two variables."
+  ],
+  [
+   "Causation",
+   "One variable directly producing a change in another."
+  ],
+  [
+   "Interpolation",
+   "Predicting inside the data range."
+  ],
+  [
+   "Extrapolation",
+   "Predicting outside the data range."
+  ],
+  [
+   "Vertex",
+   "A point in a graph."
+  ],
+  [
+   "Edge",
+   "A line joining vertices."
+  ],
+  [
+   "Degree",
+   "The number of edge ends at a vertex."
+  ],
+  [
+   "Isomorphic",
+   "Graphs with the same connections drawn differently."
+  ],
+  [
+   "Planar graph",
+   "A graph that can be drawn with no crossing edges."
+  ],
+  [
+   "Bridge",
+   "An edge whose removal disconnects the graph."
+  ],
+  [
+   "Trail",
+   "A walk with no repeated edge."
+  ],
+  [
+   "Path",
+   "A walk with no repeated vertex."
+  ],
+  [
+   "Cycle",
+   "A closed path returning to its start."
+  ],
+  [
+   "Minimum spanning tree",
+   "The cheapest set of edges connecting all vertices."
+  ],
+  [
+   "Greedy algorithm",
+   "A method that takes the best available choice at each step."
+  ],
+  [
+   "Direct variation",
+   "One quantity is a constant multiple of another."
+  ],
+  [
+   "Inverse variation",
+   "The product of two quantities is constant."
+  ],
+  [
+   "Logarithm (base 10)",
+   "The power of 10 that gives a number."
+  ],
+  [
+   "Capacity",
+   "How much a container can hold."
+  ],
+  [
+   "Similar shapes",
+   "Same shape, with sides in the same ratio."
+  ],
+  [
+   "Scale factor",
+   "The multiplier from one length to the matching length."
+  ],
+  [
+   "Hypotenuse",
+   "The longest side of a right-angled triangle."
+  ],
+  [
+   "Angle of elevation",
+   "Angle measured up from the horizontal."
+  ],
+  [
+   "Angle of depression",
+   "Angle measured down from the horizontal."
+  ],
+  [
+   "True bearing",
+   "Direction measured clockwise from north, such as 075°T."
+  ],
+  [
+   "Ambiguous case",
+   "When the given measurements allow two different triangles."
+  ]
+ ],
+ "commands": [
+  [
+   "State",
+   "A short, direct answer; no working or reasons needed."
+  ],
+  [
+   "Write down",
+   "Give the answer straight away, often read from a table or graph."
+  ],
+  [
+   "Identify",
+   "Pick out and name the required item or feature."
+  ],
+  [
+   "Describe",
+   "Give the features in words, using context (for example shape, centre, spread)."
+  ],
+  [
+   "Explain",
+   "Say why, linking to the mathematics or the data."
+  ],
+  [
+   "Calculate / Find",
+   "Work out the value and show the key working."
+  ],
+  [
+   "Show that",
+   "Give every step that leads to the stated result; do not start from the answer."
+  ],
+  [
+   "Determine",
+   "Reach an answer using working or reasoning that you show."
+  ],
+  [
+   "Solve",
+   "Find the value(s) that make the equation true, then answer in context."
+  ],
+  [
+   "Compare",
+   "Discuss similarities and differences for both groups, with numbers."
+  ],
+  [
+   "Interpret",
+   "Say what a number or feature means in the context, with units."
+  ],
+  [
+   "Justify",
+   "Support your decision with calculations or evidence."
+  ],
+  [
+   "Sketch",
+   "Draw the general shape with labelled axes and key points."
+  ],
+  [
+   "Construct / Draw",
+   "Produce an accurate, labelled graph, plot or network."
+  ],
+  [
+   "Estimate",
+   "Give a sensible approximate value and show how you got it."
+  ],
+  [
+   "Predict",
+   "Use the model to find a value, and say how reliable it is if asked."
+  ],
+  [
+   "Recommend / Decide",
+   "Choose one option and give a reason based on your results."
+  ],
+  [
+   "Hence",
+   "Use the result you have just found."
+  ]
+ ],
+ "tasks": [
+  {
+   "title": "Buying and running a first car",
+   "type": "Mathematical investigation",
+   "topics": [
+    "gm-finance",
+    "gm-sequences",
+    "gm-linear"
+   ],
+   "minutes": 100,
+   "context": "Priya wants to buy a used car. Plan how to pay for it and what it will cost to own.\n• Advertised price (GST included): $14 800\n• Cash discount: 5%\n• Priya’s savings now: $6000\n• Extra cash Priya can set aside: $450 at the end of each month\n• Price of this kind of car rises by 0.25% per month\n• Loan offer: borrow the shortfall at 9% p.a. flat (simple) interest over 2 years, plus a $200 fee\n• Depreciation options: flat rate 12% p.a. of purchase price, or reducing balance 15% p.a.\n• Car A yearly running cost: $1900 fixed plus $0.21 per km\n• Car B (hybrid) yearly running cost: $2500 fixed plus $0.15 per km",
+   "parts": [
+    {
+     "q": "Formulation: state the questions you will investigate, define your variables and list two assumptions.",
+     "marks": 4,
+     "guide": "Example: Should Priya save or borrow, and which car is cheaper to run? n = months, S_{n} = savings, P_{n} = car price, k = km per year.\nAssumptions: rates stay constant; Priya saves every month and spends none of it.\n1 mark questions, 1 mark variables with units, 2 marks for two relevant assumptions."
+    },
+    {
+     "q": "Find the discounted cash price today and the GST included in it.",
+     "marks": 3,
+     "guide": "Price = 14 800 × 0.95 = $14 060 [2]. GST = 14 060 ÷ 11 ≈ $1278.18 [1]."
+    },
+    {
+     "q": "Write recurrence relations for Priya’s savings S_{n} (ignore interest) and the discounted price P_{n}. Find the first month in which the savings cover the price.",
+     "marks": 6,
+     "guide": "S_{0} = 6000, S_{n+1} = S_{n} + 450 [1]. P_{0} = 14 060, P_{n+1} = 1.0025 P_{n} [1]. Explicit: S_{n} = 6000 + 450n, P_{n} = 14 060 × 1.0025^{n} [2].\nn = 19: S = $14 550, P ≈ $14 743 (not enough). n = 20: S = $15 000, P ≈ $14 780 (enough). So month 20 [2: table values either side and conclusion]."
+    },
+    {
+     "q": "Find the total repaid and the monthly repayment if Priya borrows today. Compare the extra cost with the price rise while saving for 20 months.",
+     "marks": 6,
+     "guide": "Shortfall = 14 060 − 6000 = $8060 [1]. Interest = 8060 × 0.09 × 2 = $1450.80 [1]. Total = 8060 + 1450.80 + 200 = $9710.80 [1]; monthly ≈ $404.62 [1].\nLoan costs $1650.80 extra; the price rise over 20 months is about 14 780 − 14 060 = $720 [1]. Saving is cheaper by about $931, but Priya waits 20 months [1]."
+    },
+    {
+     "q": "Compare the two depreciation models over 5 years. When does the reducing balance value first exceed the flat rate value?",
+     "marks": 6,
+     "guide": "Flat: d = 0.12 × 14 060 = $1687.20, V_{n} = 14 060 − 1687.20n [1]. Reducing: V_{n} = 14 060 × 0.85^{n} [1].\nn: 1, 2, 3, 4, 5. Flat: 12 372.80, 10 685.60, 8998.40, 7311.20, 5624.00. Reducing: 11 951.00, 10 158.35, 8634.60, 7339.41, 6238.50 [2].\nReducing balance is first higher at n = 4 [1]. Flat falls by equal amounts; reducing balance falls quickly then slows [1]."
+    },
+    {
+     "q": "For each car write a yearly cost rule in terms of k. Find where they are equal and advise Priya if they drive 8000 km and 15 000 km.",
+     "marks": 5,
+     "guide": "A = 1900 + 0.21k, B = 2500 + 0.15k [1]. Equal when 0.06k = 600, k = 10 000 km [2].\n8000 km: A $3580, B $3700, so A. 15 000 km: A $5050, B $4750, so B [2]."
+    },
+    {
+     "q": "Communication: write a recommendation of about 150 words, including limitations.",
+     "marks": 5,
+     "guide": "Top answers: clear choice about saving or borrowing and about the car [2]; quotes own figures [1]; comments on assumptions such as constant inflation, resale value, hybrid purchase price being unknown, interest earned on savings being ignored [2]."
+    }
+   ],
+   "tips": [
+    "Set out the report under Formulation, Exploration and Communication.",
+    "Show the table values just before and just after a threshold.",
+    "Extend it: what if the savings earned 4.8% p.a. compounding monthly? $6000 alone would grow to about $6294.42 in 12 months."
+   ]
+  },
+  {
+   "title": "Two cafés, one owner",
+   "type": "Modelling task",
+   "topics": [
+    "gm-data",
+    "gm-matrices"
+   ],
+   "minutes": 90,
+   "context": "An owner runs a North café and a South café.\n• Daily takings ($), North, 11 days: 820, 870, 905, 930, 960, 985, 1010, 1040, 1080, 1120, 1190\n• Daily takings ($), South, 11 days: 640, 780, 850, 900, 940, 1000, 1060, 1150, 1210, 1290, 1820\n• Weekly sales, North: 420 coffees, 180 muffins, 150 sandwiches\n• Weekly sales, South: 380 coffees, 240 muffins, 90 sandwiches\n• Selling prices: coffee $5.00, muffin $4.50, sandwich $11.00\n• Costs to make: coffee $1.40, muffin $1.80, sandwich $5.50\n• Loyalty members: 600 usually visit North and 400 South\n• Each week 15% of North members switch to South and 10% of South members switch to North\n• Pack X (3 small coffees and 2 slices) costs $22.60; pack Y (5 small coffees and 4 slices) costs $41.00",
+   "parts": [
+    {
+     "q": "Give the five-number summary for each café and test for outliers.",
+     "marks": 6,
+     "guide": "North: 820, 905, 985, 1080, 1190. IQR 175; fences 642.5 and 1342.5; no outliers [3].\nSouth: 640, 850, 1000, 1210, 1820. IQR 360; fences 310 and 1750; 1820 is a possible outlier [3]."
+    },
+    {
+     "q": "Sketch parallel boxplots and compare the two distributions.",
+     "marks": 5,
+     "guide": "Correct common scale, South whisker ending at 1290 with 1820 plotted separately [2]. South median is slightly higher ($1000 vs $985) [1]; South is much more variable (IQR $360 vs $175) [1]; South has one high outlier and North none, so North’s takings are more consistent [1]."
+    },
+    {
+     "q": "Use a matrix product to find each café’s weekly profit on these items.",
+     "marks": 5,
+     "guide": "Q = [[420,180,150],[380,240,90]] [1]. Profit per item column M = [[3.60],[2.70],[5.50]] [1]. QM = [[2823],[2511]] [2]. North $2823, South $2511 [1]."
+    },
+    {
+     "q": "The coffee price rises by 10% and coffee sales fall by 5%, with nothing else changing. Is total weekly profit higher?",
+     "marks": 4,
+     "guide": "New price $5.50, margin $4.10 [1]. New coffee sales 399 and 361 [1]. Total coffees 760 × 4.10 = $3116 compared with 800 × 3.60 = $2880 [1]. Yes, up $236 per week [1]."
+    },
+    {
+     "q": "Write the transition matrix, find the members at each café after 2 weeks and the long-run numbers.",
+     "marks": 6,
+     "guide": "T = [[0.85,0.10],[0.15,0.90]] with order North, South [2]. S_{1} = [[550],[450]], S_{2} = [[512.5],[487.5]], about 513 and 487 [2]. Long run (large power of T): [[400],[600]] [2]."
+    },
+    {
+     "q": "Use an inverse matrix to find the price of a small coffee and a slice.",
+     "marks": 4,
+     "guide": "[[3,2],[5,4]][[c],[s]] = [[22.60],[41.00]] [1]. det = 2, inverse = [[2,−1],[−2.5,1.5]] [2]. c = $4.20, s = $5.00 [1]."
+    },
+    {
+     "q": "Advise the owner which café needs attention, and state two limitations of your models.",
+     "marks": 4,
+     "guide": "Decision supported by at least two results, e.g. South: lower item profit, less consistent takings, but gaining members [2]. Limitations: only 11 days and one week of sales; switching percentages assumed constant; no new or lost members; rent and wages ignored [2]."
+    }
+   ],
+   "tips": [
+    "Label every matrix with what its rows and columns mean.",
+    "In comparisons, always pair a statistic with a number and the context.",
+    "Say whether the outlier day might have an explanation, such as a local event."
+   ]
+  },
+  {
+   "title": "Road safety: sleep, speed and stopping",
+   "type": "Mathematical investigation",
+   "topics": [
+    "gm-bivariate",
+    "gm-variation"
+   ],
+   "minutes": 90,
+   "context": "A school road safety team collected (invented) simulator data.\n• Hours of sleep: 4, 5, 5.5, 6, 6.5, 7, 7.5, 8, 8.5, 9\n• Reaction time (ms), same order: 395, 372, 368, 350, 341, 330, 322, 310, 305, 292\n• A line of good fit drawn by eye passes through (5, 372) and (8.5, 302)\n• Speed v (km/h): 20, 40, 60, 80, 100\n• Braking distance d (m) on a dry road: 5, 12, 25, 43, 65",
+   "parts": [
+    {
+     "q": "Formulation: pose two questions and identify the explanatory and response variable for each data set.",
+     "marks": 4,
+     "guide": "E.g. How is reaction time related to sleep? How does braking distance depend on speed? [2] Sleep → reaction time; speed → braking distance [2]."
+    },
+    {
+     "q": "Plot reaction time against sleep and describe the association.",
+     "marks": 4,
+     "guide": "Accurate labelled scatterplot [2]. Strong, negative, linear association between hours of sleep and reaction time [2]."
+    },
+    {
+     "q": "Find the equation of the line and interpret the slope and intercept.",
+     "marks": 5,
+     "guide": "b = (302 − 372) ÷ (8.5 − 5) = −20; a = 472, so R = 472 − 20h [2]. Each extra hour of sleep is associated with reaction time about 20 ms shorter [2]. Intercept: 472 ms at 0 hours, an extrapolation that is not meaningful [1]."
+    },
+    {
+     "q": "Predict reaction time for 6.8 hours and 1 hour of sleep. Comment on reliability and causation.",
+     "marks": 5,
+     "guide": "6.8 h: 336 ms, interpolation, reasonably reliable [2]. 1 h: 452 ms, extrapolation, unreliable [1]. The data show association; a controlled experiment is needed to establish cause, as factors such as age or screen use may matter [2]."
+    },
+    {
+     "q": "Show d against v is not linear, then transform using v² and find a model d = kv² + c.",
+     "marks": 6,
+     "guide": "Differences 7, 13, 18, 22 are not constant [1]. v²: 400, 1600, 3600, 6400, 10 000 [1]; plot is close to linear [1]. Using end points: k = 60 ÷ 9600 = 0.00625, c = 2.5, so d = 0.00625v² + 2.5 [3]."
+    },
+    {
+     "q": "Predict braking distance at 110 km/h. On a wet road k increases by 40% (c unchanged): find the new distance, and the greatest dry-road speed that stops within 50 m.",
+     "marks": 6,
+     "guide": "Dry: 0.00625 × 12 100 + 2.5 ≈ 78.1 m (extrapolation) [2]. Wet k = 0.00875: ≈ 108.4 m [2]. 50 = 0.00625v² + 2.5 gives v² = 7600, v ≈ 87.2 km/h [2]."
+    },
+    {
+     "q": "Communication: at 60 km/h, how much further does a car travel during a 372 ms reaction than a 330 ms reaction? Write a safety message using your findings.",
+     "marks": 5,
+     "guide": "60 km/h = 16.67 m/s [1]; extra = 16.67 × 0.042 ≈ 0.70 m [2]. Message quoting both models and noting that the data are invented or limited, and that reaction distance adds to braking distance [2]."
+    }
+   ],
+   "tips": [
+    "Name both variables in every description.",
+    "Always state whether a prediction is interpolation or extrapolation.",
+    "Compare model values with the data (e.g. 12.5 m against 12 m at 40 km/h) to justify the fit."
+   ]
+  },
+  {
+   "title": "Designing the nature park tracks",
+   "type": "Problem-solving task",
+   "topics": [
+    "gm-networks",
+    "gm-trig"
+   ],
+   "minutes": 90,
+   "context": "A park has six sites: Campsite C, Ranger station R, Picnic area P, Lookout L, Waterfall W, Bird hide B.\n• Track lengths (m): CL 1400, CR 600, RL 700, CP 900, RP 500, LW 900, PW 1400, LB 800, WB 600, PB 1100\n• Track CL is straight: L is 1.4 km from C on a bearing of 055°T\n• Track LW is straight: W is 0.9 km from L on a bearing of 140°T\n• At the lookout there is a tower. From a point 150 m from its base on level ground, a person with eye height 1.6 m sees the top at an elevation of 14°",
+   "parts": [
+    {
+     "q": "Draw the network and state the degree of each vertex.",
+     "marks": 4,
+     "guide": "Correct weighted network [2]. Degrees: C 3, R 3, P 4, L 4, W 3, B 3 [2]."
+    },
+    {
+     "q": "Find the shortest route from C to W.",
+     "marks": 3,
+     "guide": "C–R–L–W = 600 + 700 + 900 = 2200 m [2]. Show at least two other routes, e.g. C–L–W 2300 m and C–P–W 2300 m [1]."
+    },
+    {
+     "q": "Water pipes must connect all sites along tracks using the least length. Find the pipes and total length.",
+     "marks": 5,
+     "guide": "Kruskal: RP 500, CR 600, WB 600, RL 700, LB 800 [3]. Skip cycles; 6 vertices need 5 edges [1]. Total 3200 m [1]."
+    },
+    {
+     "q": "A ranger wants to walk every track and return to the start. Explain why some tracks must be repeated and find the shortest such walk.",
+     "marks": 6,
+     "guide": "Four odd vertices (C, R, W, B), so no Eulerian circuit [2]. Pair them: repeating CR (600) and WB (600) is the least extra, 1200 m [2]. All tracks total 8900 m, so the walk is 10 100 m [2]."
+    },
+    {
+     "q": "A straight cable is run from C to W. Find its length and the true bearing of W from C.",
+     "marks": 7,
+     "guide": "Back bearing of C from L is 235°, so angle CLW = 235° − 140° = 95° [2]. CW² = 1.4² + 0.9² − 2 × 1.4 × 0.9 × cos 95°, CW ≈ 1.729 km [2]. sin C = 0.9 sin 95° ÷ 1.729, C ≈ 31.2° [2]. Bearing = 055° + 31.2° ≈ 086°T [1]."
+    },
+    {
+     "q": "Find the area of triangle CLW in hectares (1 km² = 100 ha) and the height of the tower.",
+     "marks": 4,
+     "guide": "Area = ½ × 1.4 × 0.9 × sin 95° ≈ 0.6276 km² ≈ 62.8 ha [2]. Height = 150 tan 14° + 1.6 ≈ 39.0 m [2]."
+    },
+    {
+     "q": "The park can build one new track. Suggest where to add it so that a walker can cover every track once (not necessarily returning), and justify.",
+     "marks": 3,
+     "guide": "Join two of the odd vertices, e.g. a new C–R path or W–B path [1]. This leaves exactly two odd vertices [1], so an Eulerian trail exists between them [1]."
+    }
+   ],
+   "tips": [
+    "Draw a north line at C and at L before finding any angle.",
+    "Keep unrounded values on the calculator between parts.",
+    "For open-ended parts, give a reason based on degrees, not just a picture."
+   ]
+  },
+  {
+   "title": "The community garden",
+   "type": "Modelling task",
+   "topics": [
+    "gm-measurement",
+    "gm-linear"
+   ],
+   "minutes": 90,
+   "context": "A school is building a garden.\n• 4 raised beds, each 3.0 m × 1.2 m × 0.4 m (internal)\n• Order 10% more soil than the bed volume; soil is sold in 0.5 m³ lots at $85 per m³\n• Delivery: $60 for distance d with 0 < d ≤ 10 km; $90 for 10 < d ≤ 20 km; $130 for 20 < d ≤ 35 km\n• The school is 20 km from the supplier\n• Water tank: cylinder, radius 0.9 m, height 1.8 m\n• Watering uses 170 L per day; the tank must not drop below 500 L\n• Shed roof: 6 m × 4 m horizontal area; 90% of rain is collected\n• Herb bed: sector of radius 2.5 m and angle 120°\n• Paint: 1 L covers 8 m²; 2 coats on the tank’s curved side and top",
+   "parts": [
+    {
+     "q": "Find the soil to order and the total cost with delivery.",
+     "marks": 5,
+     "guide": "Beds: 4 × 3 × 1.2 × 0.4 = 5.76 m³ [1]. With 10% extra 6.336 m³, order 6.5 m³ [2]. Soil $552.50 [1]; 20 km is in the $90 step, total $642.50 [1]."
+    },
+    {
+     "q": "Sketch the step graph for delivery cost, showing end points correctly.",
+     "marks": 3,
+     "guide": "Three horizontal segments at 60, 90, 130 [1]; open circle at the left and filled circle at the right of each [1]; labelled axes [1]."
+    },
+    {
+     "q": "Find the tank capacity in litres. Model the water left after t days with no rain, starting full, and find how long until 500 L.",
+     "marks": 6,
+     "guide": "V = π × 0.9² × 1.8 ≈ 4.580 m³ ≈ 4580 L [2]. W = 4580 − 170t [2]. 500 = 4580 − 170t gives t ≈ 24.0, so 24 whole days (W ≈ 500.4 L) [2]."
+    },
+    {
+     "q": "After 15 days, 35 mm of rain falls. How much water is then in the tank?",
+     "marks": 3,
+     "guide": "Before rain: 4580.44 − 2550 ≈ 2030 L [1]. Collected: 24 × 35 × 0.9 = 756 L [1]. Total ≈ 2786 L, below capacity [1]."
+    },
+    {
+     "q": "Find the area and perimeter of the herb bed.",
+     "marks": 4,
+     "guide": "Area = (120/360) × π × 2.5² ≈ 6.54 m² [2]. Perimeter = (120/360) × 2π × 2.5 + 5 ≈ 10.24 m [2]."
+    },
+    {
+     "q": "How many whole litres of paint are needed? Will a 3.2 m stake fit diagonally inside one bed?",
+     "marks": 5,
+     "guide": "Area = 2π(0.9)(1.8) + π(0.9)² ≈ 12.72 m² [2]. Two coats: 25.45 m² ÷ 8 ≈ 3.18 L, so 4 L [1]. Diagonal = √(3² + 1.2² + 0.4²) ≈ 3.26 m, so yes [2]."
+    },
+    {
+     "q": "A larger similar tank has every length 1.5 times as big. Is it worth it if it costs twice as much? Justify and state an assumption.",
+     "marks": 4,
+     "guide": "k³ = 3.375 [1]; capacity ≈ 15 459 L [1]. 3.375 times the water for 2 times the price, so better value per litre [1]; assumes it fits the site and there is enough rain to fill it [1]."
+    }
+   ],
+   "tips": [
+    "Round purchases UP to the next whole lot.",
+    "Convert m³ to litres early and write the units.",
+    "Draw each solid and list the faces you are including."
+   ]
+  }
+ ]
+}
